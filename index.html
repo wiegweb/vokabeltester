@@ -457,6 +457,19 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 .vc-all{margin-left:.2rem}
 .ans-group.dec-1 .ag-answer{color:#1f7a4d}.ans-group.dec-h .ag-answer{color:#9a5b00}.ans-group.dec-0 .ag-answer{color:#b3261e}
 .vocab-card .vc-head+.ans-group{border-top:0}
+/* ===== Feinschliff (Nov. 2026): gleiche Farben, ruhigere Überschriften, klare Eingabefelder, Grün für Hauptaktionen ===== */
+h1{letter-spacing:-.02em}h2{letter-spacing:-.015em}
+.btn{background:var(--ok);border-color:var(--ok)}.btn:hover{filter:brightness(1.08)}
+.btn.sec{background:#fff;color:var(--ink);border-color:#c5d2dc}.btn.danger{background:var(--bad);border-color:var(--bad)}
+.codeentry-form input{font-family:var(--font);font-weight:600;font-size:1.6rem;letter-spacing:.14em;border:1.5px solid var(--line);border-radius:12px}
+.codeentry-form input::placeholder{font-weight:400;letter-spacing:normal}
+.sheet .item{background:#fff;border:0;border-radius:14px;padding:14px 16px 16px 6px;margin:0 0 10px;box-shadow:0 1px 2px rgba(15,36,56,.06)}
+.item .q{font-size:1.15rem}
+.item .ans{margin-top:.45rem}
+.ans input{border:1.5px solid var(--line);border-radius:10px;padding:.55rem .75rem;background:#fff}
+.ans input:focus-visible{border-color:var(--focus);box-shadow:0 0 0 3px rgba(29,154,102,.18)}
+.stick{border-top:0;background:linear-gradient(rgba(244,248,248,0),var(--paper) 22%)}
+#btn-submit{width:100%;min-height:52px;font-size:1.05rem}
 </style>
 </head>
 <body>
