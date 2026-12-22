@@ -10798,8 +10798,8 @@ function pdfReport(test, rows, confirmed, closedAt) {
   var FOOT_SIZE = 7.5, FOOT_LH = 9.3;
   function footWrap(sentences) { return sentences.reduce(function (a, s) { return a.concat(pdfWrap(s, FOOT_SIZE, false, CW)); }, []); }
   var footLines = {
-    sheet: footWrap(['Deine Antworten werden nach festen Regeln vorkorrigiert, nicht von einer KI (automatisierter Vergleich mit Lösung).', 'Zweifelsfälle (Tippfehler o. Ä.) und Note entscheidet deine Lehrkraft.']),
-    overview: footWrap(['Antworten werden nach festen Regeln vorkorrigiert, nicht von einer KI (automatisierter Vergleich mit Lösung).', 'Zweifelsfälle (Tippfehler o. Ä.) und Noten entscheidet die Lehrkraft.'])
+    sheet: footWrap(['Automatisierte Vorkorrektur · Abschließende Bewertung durch die Lehrkraft']),
+    overview: footWrap(['Automatisierte Vorkorrektur · Abschließende Bewertung durch die Lehrkraft'])
   };
   var FOOT_TOP = PDF_H - 10 * PDF_MM - Math.max(footLines.sheet.length, footLines.overview.length) * FOOT_LH - 4;
   var LIMIT = FOOT_TOP - 8;
@@ -11804,7 +11804,7 @@ function codeEntryHtml() {
     '</div>' + studentNoteHtml() + '</div>';
 }
 function studentNoteHtml() {
-  return '<div class="student-note"><p><span>Deine Eingaben werden VORkorrigiert.</span> <span>Die Note gibt deine Lehrkraft.</span></p>' +
+  return '<div class="student-note"><p><span>Automatisierte Vorkorrektur</span> · <span>Abschließende Bewertung durch die Lehrkraft</span></p>' +
     '<p><span>Dein Name wird nicht abgefragt –</span> <span>nur dein Kürzel.</span> <span>Das Kürzel wird nach ' + KEEP_DAYS + ' Tagen gelöscht.</span></p></div>';
 }
 function renderCodeEntry() { APP.innerHTML = codeEntryHtml(); bindCodeBar(); }
