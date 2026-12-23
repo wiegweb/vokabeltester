@@ -224,252 +224,217 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<title>Vokabeltest</title>
+<title>Vokabeltester</title>
 <link rel="icon" type="image/png" href="data:image/png;base64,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">
 <link rel="apple-touch-icon" href="data:image/jpeg;base64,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">
-<meta name="theme-color" content="#f4f8f8">
+<meta name="theme-color" content="#bdf0dc">
 <style>
-:root{--paper:#f4f8f8;--paper-2:#e8f5f0;--ink:#0f2438;--ink-2:#4b5b70;--rule:#dce6ea;--line:#a7b7c7;--ok:#15804d;--near:#9a6400;--bad:#c7361a;--focus:#1d9a66;--font:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--mint:#e8f7f0;--green:#2ab86e;--sky:#7cb9d2}
+/* Gleicher Maßstab wie Grammarbeit: Größen, Abstände und Formen stimmen überein, nur die Farben sind eigene –
+   Navy (Visier), Mint und Grün (Haken, Stift), Blaugrau (Zeilen), Rot (Kreuz). Keine externen Schriften. */
+:root{--paper:#f4f8f8;--paper-2:#e8f5f0;--ink:#0f2438;--ink-2:#4b5b70;--rule:#dce6ea;--line:#a7b7c7;--edge:#bdd5cf;--ok:#15804d;--ok-bg:#eefaf3;--bad:#c7361a;--bad-2:#b3261e;--bad-bg:#fdece8;--amber:#8a5a00;--amber-bg:#fff6e0;--amber-line:#d8a126;--focus:#1d9a66;--acc:#0f6b42;--sky:#eaf3f6;--fade:linear-gradient(100deg,#15804d,#0d7a83) border-box;--soft:linear-gradient(100deg,#e2f7ec,#e6f2fa);--shadow:0 1px 2px rgba(15,36,56,.06);
+  --font:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,Consolas,monospace}
 *{box-sizing:border-box}
-html{font-size:17px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.5}
-.wrap{max-width:720px;margin:0 auto;padding:22px 20px 90px}
-h1{font-size:2rem;line-height:1.15;margin:0 0 .3rem;font-weight:700;letter-spacing:-.01em}
-h2{font-size:1.3rem;line-height:1.25;margin:2.2rem 0 .7rem}
-h3{font-size:1.05rem;margin:1.4rem 0 .3rem}
-p{margin:.4rem 0}
-.muted{color:var(--ink-2)}
-.small{font-size:.9rem}
+html{-webkit-text-size-adjust:100%;background:var(--paper)}
+body{margin:0;min-height:100vh;overflow-x:clip;background:linear-gradient(rgba(244,248,248,0) 40%,#f4f8f8) top/100% 330px no-repeat,linear-gradient(112deg,#bdf0dc 0%,#c3eeea 45%,#c6e6f7 100%) top/100% 330px no-repeat,var(--paper);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.5}
+button,input,select,textarea{font:inherit;color:inherit}
 a{color:var(--ink)}
-label.f{display:block;margin:1.1rem 0 .3rem;font-weight:700}
-label.f .muted{font-weight:400}
-label.f .hint-line{display:block;font-size:.78rem;margin-top:.2rem}
-input[type=text],input[type=number],input[type=url],textarea,select{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#fff;border:1.5px solid var(--rule);border-radius:6px;padding:.6rem .7rem;margin:0}
-input[type=file]{font:inherit;font-size:.95rem;max-width:100%}
-textarea{min-height:190px;line-height:1.45;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.95rem}
-textarea.short{min-height:72px}
-input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-.btn{font:inherit;font-weight:700;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:8px;padding:.7rem 1.1rem;cursor:pointer;min-height:46px}
-.btn.sec{background:transparent;color:var(--ink)}
-.btn.sm{padding:.4rem .75rem;min-height:38px;font-size:.9rem}
+h1,h2,h3{line-height:1.2}
+h1{font-size:2rem;font-weight:800;letter-spacing:-.025em;margin:0 0 6px}
+h2{font-size:1.2rem;font-weight:800;margin:28px 0 10px}
+h3{font-size:1.02rem;font-weight:700;margin:20px 0 6px}
+p{margin:6px 0}
+.wrap{max-width:900px;margin:0 auto;padding:24px 22px 48px}
+.muted{color:var(--ink-2)}
+.small{font-size:.88rem}
+.s-ok{color:var(--ok)}.s-bad{color:var(--bad)}
+.big{font-size:2rem;font-weight:800;letter-spacing:-.02em;margin:8px 0}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;max-width:100%;padding:10px 20px;border-radius:12px;border:1.5px solid transparent;background:var(--fade);color:#fff;font-weight:700;font-size:1.02rem;line-height:1.3;text-align:center;cursor:pointer;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.btn:disabled{opacity:.55;cursor:default}
+.btn.sec{background:#fff;color:var(--acc);border-color:var(--edge)}
 .btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
-.btn:disabled{opacity:.45;cursor:default}
-.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin:.8rem 0}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
-@media (max-width:520px){.grid2{grid-template-columns:1fr}}
-.opt{display:flex;gap:.6rem;align-items:flex-start;margin:.5rem 0}
-.opt input{width:20px;height:20px;margin:3px 0 0;flex:none}
-.card{background:#fff;border:1.5px solid var(--rule);border-radius:10px;padding:1rem 1.1rem 1.2rem;margin:1rem 0}
-.notice{border-left:4px solid var(--near);background:#FFF7E4;padding:.6rem .9rem;border-radius:0 6px 6px 0;margin:.8rem 0}
-.notice.err{border-left-color:var(--bad);background:#FBEDEB}
-.notice.good{border-left-color:var(--ok);background:#EAF5EE}
-.notice.info{border-left-color:var(--line);background:var(--paper-2)}
-#qr{margin:.6rem 0 .2rem;display:inline-block;padding:10px;background:#fff;border:1px solid var(--rule)}
-#qr:empty{display:none}
-ul.tests{list-style:none;padding:0;margin:0}
-ul.tests li{padding:.7rem 0;border-bottom:1px solid var(--rule)}
-ul.tests li .row{margin:.35rem 0 0}
-pre{background:var(--paper-2);border-radius:8px;padding:.8rem;overflow:auto;font-size:.78rem;line-height:1.45;max-height:340px}
-code{background:var(--paper-2);padding:.05rem .35rem;border-radius:4px;font-size:.92em}
-details{border-top:1px solid var(--rule);padding:.2rem 0}
-details summary{cursor:pointer;font-weight:700;padding:.5rem 0}
-details.more{border:1.5px solid var(--rule);border-radius:10px;padding:.2rem 1rem;margin:1.4rem 0}
-table.t{width:100%;border-collapse:collapse;margin:.5rem 0;font-size:.95rem}
-table.t th,table.t td{text-align:left;padding:.35rem .4rem;border-bottom:1px solid var(--rule);vertical-align:top}
-table.t th{font-weight:700}
-table.mini{width:auto;margin:.5rem 0 .2rem}
-.tablewrap{overflow-x:auto}
-/* Testbogen */
-.timer{position:sticky;top:0;background:var(--paper);padding:.55rem 0;border-bottom:1px solid var(--rule);z-index:5;display:flex;justify-content:space-between;font-variant-numeric:tabular-nums;font-weight:700}
-.timer.low{color:var(--bad)}
-.sheet{margin:1rem 0 0;padding:0;list-style:none}
-.item{display:grid;grid-template-columns:2.3rem 1fr;gap:.15rem .6rem;align-items:baseline;padding:.85rem 0;border-bottom:1px solid var(--rule)}
-.item .no{color:var(--ink-2);text-align:right;font-variant-numeric:tabular-nums}
-.item .q{font-size:1.2rem;font-weight:700}
-.item .q .hint{font-weight:400;color:var(--ink-2);font-size:.9rem;margin-left:.5rem}
-.item .ans{grid-column:2}
-.ans input{width:100%;font:inherit;font-size:1.2rem;padding:.45rem .2rem;border:0;border-bottom:2px solid var(--line);border-radius:0;background:transparent;color:var(--ink);margin:0}
-.ans input:focus-visible{outline:none;border-bottom-color:var(--focus)}
-.res{display:grid;grid-template-columns:1.5rem 1fr;gap:.2rem .5rem;padding:.55rem 0;border-bottom:1px solid var(--rule)}
-.s-ok{color:var(--ok)} .s-bad{color:var(--bad)}
-.big{font-size:2.8rem;font-weight:700;line-height:1.1;margin:.5rem 0}
-.stick{position:sticky;bottom:0;background:var(--paper);padding:.8rem 0 .2rem;border-top:1px solid var(--rule);margin-top:1rem}
-.overlay{position:fixed;inset:0;background:rgba(27,42,74,.6);display:flex;align-items:center;justify-content:center;padding:1rem;z-index:20}
-.overlay .card{max-width:420px;margin:0}
-/* Live-Auswertung */
-.count{font-size:3.2rem;font-weight:700;line-height:1;font-variant-numeric:tabular-nums;margin:.3rem 0}
-.bar{height:14px;background:var(--paper-2);border-radius:8px;overflow:hidden;margin:.5rem 0 1rem;border:1px solid var(--rule)}
-.bar > span{display:block;height:100%;background:var(--ok);transition:width .4s ease}
-
-
-
-@media print{
-  body{background:#fff} .noprint{display:none!important}
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  body.print-key .wrap>*:not(#result){display:none} body.print-key #result>*:not(#key){display:none}
-  #result{border:0;padding:0}
-}
-/* Quiet,high contrast interface. No external fonts or UI dependencies. */
-
-.wrap{max-width:820px;padding:32px 24px 96px}h1{font-size:2.15rem;letter-spacing:-.045em}h2{letter-spacing:-.025em}h3{letter-spacing:-.01em}
-.card{border-radius:18px;padding:24px;border:1px solid var(--rule);box-shadow:0 4px 22px #163c2805}.btn{border-radius:12px;transition:background .15s,transform .15s}.btn:hover{filter:brightness(1.1)}.btn.sec{background:#fff}.btn:active{transform:translateY(1px)}
-input[type=text],input[type=number],input[type=url],textarea,select{border-radius:10px;border-width:1px;padding:.72rem .8rem}details.more{background:#fff;border:1px solid var(--rule);border-radius:16px}summary{list-style-position:inside}.nav{display:flex;align-items:center;gap:6px;margin-bottom:32px;flex-wrap:wrap}.nav a{text-decoration:none;padding:9px 14px;border-radius:10px;font-size:.88rem;font-weight:600}.nav a.active{background:var(--ink);color:white}.brand{margin-right:auto;font-weight:800;letter-spacing:-.03em}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:700;color:var(--ink-2);margin-bottom:10px}
-.tip{display:inline-block;border:0;vertical-align:middle;margin:0 0 0 8px;max-width:100%;font-size:.88rem;font-weight:400}.tip summary{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);width:24px;height:24px;border-radius:50%;padding:0;list-style:none}.tip summary::-webkit-details-marker{display:none}.tip[open]{display:block;margin:8px 0;background:var(--paper-2);padding:12px;border-radius:10px}.tip[open] summary{margin-bottom:5px}.tip p{max-width:62ch}.grade-row{display:grid;grid-template-columns:100px 1fr 110px;gap:14px;align-items:center;padding:9px 0}.grade-row input[type=range]{width:100%;accent-color:var(--ink);min-height:36px}.grade-row input[type=number]{padding:7px;font-variant-numeric:tabular-nums}.grade-preview{display:flex;flex-wrap:wrap;gap:7px;font-size:.8rem;margin:12px 0}.grade-preview span{padding:6px 10px;border-radius:8px;background:var(--paper-2)}
-#qr-result{background:white;padding:18px;display:inline-block;max-width:100%;border-radius:14px}#qr-result img,#qr-result canvas{max-width:100%;height:auto!important;image-rendering:pixelated}#scan-video{width:100%;max-height:350px;border-radius:14px;background:#182e2a}#scan-status{min-height:2.5em}.badge{display:inline-block;font-size:.76rem;font-weight:600;border-radius:6px;background:var(--paper-2);padding:3px 7px}.review-item{padding:14px 0;border-bottom:1px solid var(--rule)}.review-item .answer{font-size:1.1rem;margin:6px 0}.review-item select{max-width:190px}.review-item button{font-size:.8rem}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.notice{border-radius:10px;border-left-width:3px}.ans input{border-radius:0}.sheet .item{padding:19px 0}.stick{padding:14px 0}.stick .btn{min-width:160px}.overlay{backdrop-filter:blur(4px)}.overlay .card{width:100%}button.icon{border:1px solid var(--rule);background:white;border-radius:8px;padding:6px 10px;font:inherit}.tablewrap{border:1px solid var(--rule);border-radius:12px;background:white;padding:8px}
-@media(max-width:540px){.wrap{padding:20px 16px 80px}.card{padding:18px}.grade-row{grid-template-columns:75px 1fr 78px;gap:8px}.nav{margin-bottom:24px}.nav a{padding:8px 10px}.brand{width:100%}h1{font-size:1.85rem}.btn{max-width:100%}}
-@media print{.nav,.toolbar,.noprint{display:none!important}thead{display:table-header-group}@page{size:A4;margin:15mm}.card{box-shadow:none}}
-.grade-stepper{display:flex;align-items:center;gap:4px}.grade-stepper input{width:66px;text-align:center;appearance:textfield}.grade-stepper input::-webkit-inner-spin-button{appearance:none}.grade-row{grid-template-columns:100px 1fr 154px}.grade-stepper .icon{min-height:38px;min-width:36px;padding:4px}.grade-stepper input{padding:6px}
-@media(max-width:540px){.grade-row{grid-template-columns:70px 1fr;gap:8px}.grade-row>input[type=range]{grid-column:1/-1;grid-row:auto}.grade-stepper{grid-column:2;grid-row:auto;justify-self:end}.grade-row{position:relative;padding-bottom:44px}.grade-row>input[type=range]{position:absolute;bottom:0}.grade-row label{white-space:nowrap}.grade-stepper input{width:62px}}
-
-
-/* Code am Beamer, Code-Eingabe */
-.code-form{display:flex;gap:.5rem;flex:1 1 250px;max-width:340px}
-.code-form input{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:1.15rem;letter-spacing:.12em;text-transform:uppercase}
-.code-form input::placeholder{letter-spacing:normal;text-transform:none;font-family:var(--font);font-size:1rem}
-.codebox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;background:var(--paper-2);border-radius:14px;padding:18px 20px;margin:.9rem 0 .2rem}
-.code-steps{margin:0}.code-steps dt{font-size:.85rem;font-weight:600;color:var(--ink-2);margin-top:12px}.code-steps dt:first-child{margin-top:0}.code-steps dd{margin:2px 0 0}
-.code-addr{font-weight:700;font-size:1.05rem;overflow-wrap:anywhere}
-.code-big{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:2.5rem;font-weight:800;letter-spacing:.06em;line-height:1.1}
-.code-big span+span,.beamer-code span+span{margin-left:.4em}
-.codebox-qr{text-align:center}.codebox #qr{margin:0;border:0;border-radius:10px;padding:12px}.codebox #qr-note{margin:.2rem 0 0}
-.steps-list{padding-left:1.4rem;margin:.4rem 0 1rem}.steps-list>li{margin:0 0 1.1rem;padding-left:.2rem}.steps-list .row{margin:.5rem 0}.steps-list label.f{margin-top:.7rem}
-.beamer{position:fixed;inset:0;z-index:60;background:#fff;color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3vh;padding:5vh 5vw;overflow:auto}
-.beamer-close{position:absolute;top:16px;right:16px}
-.beamer-title{margin:0;font-size:clamp(1.1rem,2.4vw,2rem);color:var(--ink-2);text-align:center}
-.beamer-main{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4vh 6vw}
-.beamer-steps{margin:0}.beamer-steps dt{font-size:clamp(1rem,2vw,1.6rem);font-weight:600;color:var(--ink-2);margin-top:3vh}.beamer-steps dt:first-child{margin-top:0}.beamer-steps dd{margin:.4vh 0 0}
-.beamer-addr{font-size:clamp(1.3rem,3.4vw,3rem);font-weight:700;overflow-wrap:anywhere}
-.beamer-code{font-family:ui-monospace,'SF Mono',Menlo,Consolas,monospace;font-size:clamp(3.5rem,12vw,10rem);font-weight:800;letter-spacing:.05em;line-height:1}
-.beamer-qr{margin:0;text-align:center}.beamer-qr-box img{width:min(34vh,340px)!important;height:auto!important;image-rendering:pixelated}.beamer-qr figcaption{color:var(--ink-2);font-size:clamp(.9rem,1.6vw,1.2rem);margin-top:.6rem}
-#setup.card>h2:first-child{margin-top:0}
-@media print{.beamer{display:none!important}}
-.codeentry{min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 0}
-.codeentry-card{max-width:380px;width:100%;text-align:center}
-.codeentry-card .eyebrow{text-align:center}
-.codeentry-form{flex-direction:column;max-width:none;margin-top:1.1rem;gap:.7rem}
-.codeentry-form input{font-size:1.35rem;text-align:center;padding:.85rem}
-.codeentry-form button{width:100%;min-height:52px}
-.codeentry-back{margin-top:1.3rem}
-#code-err:empty{display:none}
-/* Hinweis für Lernende: Vorkorrektur, Note, Kürzel – dezent unter der Karte */
-.student-note{margin:16px 0 0;font-size:.8rem;line-height:1.5;color:var(--ink-2)}
-.student-note p{margin:0}.student-note p+p{margin-top:.3rem}.student-note span{display:inline-block}
-.codeentry .student-note{max-width:380px;margin:20px auto 0;text-align:center}
-@media print{.student-note{display:none}}
-/* ===== Farbwelt nach dem Logo: Navy (Visier),Mint/Grün (Haken, Stift),Blaugrau (Zeilen),Rot (Kreuz) ===== */
-
-html{background:var(--paper)}
-body{background:radial-gradient(1000px 380px at 0% -140px,rgba(178,246,226,.5),transparent 65%),radial-gradient(900px 360px at 100% -160px,rgba(124,185,210,.22),transparent 65%),var(--paper)}
-.eyebrow{color:var(--ok)}
-.brand{display:flex;align-items:center;gap:14px;font-size:1.15rem}
-.brand-logo{width:80px;height:80px;border-radius:20px;background:#fff;box-shadow:0 0 0 1px rgba(15,36,56,.06),0 4px 14px rgba(15,36,56,.08)}
-.entry-logo{display:block;width:96px;height:96px;margin:0 auto 6px}
-@media(max-width:540px){.brand-logo{width:64px;height:64px;border-radius:16px}.brand{gap:12px}}
-.nav a{color:var(--ink)}.nav a:hover{background:var(--mint)}.nav a.active,.nav a.active:hover{background:var(--ink);color:#fff}
-.card{border-color:var(--rule);box-shadow:0 1px 2px rgba(15,36,56,.04),0 8px 24px rgba(15,36,56,.05)}
-.btn{background:var(--ink);border-color:var(--ink);color:#fff}.btn.sec{background:#fff;color:var(--ink);border-color:#c5d2dc}.btn.sec:hover{background:var(--mint);filter:none}
-input[type=text],input[type=number],input[type=url],textarea,select{border-color:#d3dee5}
-.notice{background:#fff6e0;border-left-color:#d8a126}
-.notice.good{background:#e8f7ef;border-left-color:var(--green)}
-.notice.err{background:#fdece8;border-left-color:#e8472e}
-.notice.info{background:#eef4f8;border-left-color:var(--sky)}
-.tip summary{border-color:var(--line);color:var(--ink-2)}.tip[open]{background:var(--mint)}
-.opt .tip,label .tip{font-weight:400}
-details.more{background:#fff}
-details.announce{margin:1rem 0 .4rem}
-.opt input,.grade-row input[type=range]{accent-color:var(--ok)}
-.codebox{background:linear-gradient(135deg,#e9faf3,#e8f1f8);border:1px solid #cfeee1}
-.bar>span{background:var(--green)}
-#scan-video{background:var(--ink)}
-.overlay{background:rgba(15,36,56,.55)}
-.beamer{background:radial-gradient(900px 420px at 50% -180px,rgba(178,246,226,.45),transparent 70%),#fff}
-.codeentry-card{box-shadow:0 1px 2px rgba(15,36,56,.04),0 12px 32px rgba(15,36,56,.08)}
-.card>details:first-child{border-top:0;padding-top:0}
-.card>label.f:first-child{margin-top:0}
-#app.sent-ok #delivery,#app.sent-ok #download-answer,#app.sent-ok #copy-answer,#app.sent-ok #local-data{display:none}
+.btn.sm{min-height:44px;padding:6px 14px;font-size:.92rem;border-radius:10px}
+.btn.quiet{background:none;border-color:transparent;color:var(--acc);font-weight:600;text-decoration:underline;padding-left:6px;padding-right:6px}
+.btn.wide{width:100%;min-height:52px;margin-top:12px}
+@media(hover:hover){.btn:not(:disabled):hover{filter:brightness(1.07)}.btn.sec:not(:disabled):hover{filter:none;background:var(--paper-2)}}
+.row,.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.card{background:#fff;border-radius:18px;padding:22px 24px;margin:16px 0;box-shadow:var(--shadow)}
+.card>h2:first-child,.card>h3:first-child,.card>label.f:first-child,.card>.toolbar:first-child,.card>.grid2:first-child label.f{margin-top:0}
+.notice{border-left:4px solid var(--amber-line);background:var(--amber-bg);border-radius:10px;padding:10px 14px;margin:12px 0}
+.notice.info{border-left-color:var(--line);background:var(--sky)}
+.notice.good{border-left-color:var(--ok);background:var(--ok-bg)}
+.notice.err{border-left-color:var(--bad);background:var(--bad-bg)}
+.notice .row{margin-bottom:0}
+label.f{display:block;font-weight:700;margin:16px 0 6px}
+label.f .muted{font-weight:400}
+.hint-line{display:block;font-size:.82rem;line-height:1.4;margin-top:2px}
+input[type=text],input[type=number],input[type=url],textarea,select{width:100%;margin:0;font-size:1rem;background:#fff;border:1.5px solid var(--rule);border-radius:10px;padding:.7rem .8rem}
+input[type=number]{-moz-appearance:textfield;appearance:textfield}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+textarea{min-height:220px;resize:vertical}textarea.short{min-height:76px}
+select{-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230f6b42' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:38px}
+details{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}details+details{border-top:0}details[open]{padding-bottom:12px}
+.small+details{margin-top:12px}
+details>summary{cursor:pointer;font-weight:700;padding:10px 0;min-height:44px;list-style-position:inside}
+code{background:var(--paper-2);padding:.05rem .35rem;border-radius:4px;font-size:.92em;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper-2);border-radius:12px;padding:14px;font-size:.78rem;line-height:1.5;margin:12px 0 0}
 .boot-wait{opacity:0;animation:bootfade .2s .6s forwards}@keyframes bootfade{to{opacity:1}}
-a.btn{text-decoration:none;display:inline-flex;align-items:center}
-.live-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.live-head h1{margin-bottom:.1rem}
-.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:1rem 0}
-.kpi{background:#fff;border:1px solid var(--rule);border-radius:14px;padding:12px 14px}.kpi b{display:block;font-size:1.6rem;line-height:1.1}.kpi span{font-size:.82rem;color:var(--ink-2)}
-.live-t td,.live-t th{white-space:nowrap}.live-t td:last-child{white-space:normal}.live-t tr.flag td:first-child{box-shadow:inset 3px 0 0 #e8472e}
-@media(max-width:560px){.live-t th:nth-child(4),.live-t td:nth-child(4){display:none}.live-t td,.live-t th{white-space:normal;padding-left:6px;padding-right:6px}.kpi b{font-size:1.35rem}}
-@media print{body{background:#fff}}
-/* Navigation: Tests und Empfangen als Reiter, Einrichtung dezent darunter */
-.nav-main{display:flex;flex-direction:column;align-items:flex-end;gap:4px}
-.nav-tabs{display:flex;gap:6px}
-.nav a.nav-setup{padding:2px 0 2px 6px;font-size:.8rem;font-weight:600;color:var(--ink-2);background:none}
-.nav a.nav-setup:hover{color:var(--ink);background:none;text-decoration:underline}
-.nav a.nav-setup.current{color:var(--ink);text-decoration:underline}
-@media(max-width:540px){.nav-main{width:100%;flex-direction:row;align-items:center;justify-content:space-between}}
-/* Bogen je Person im PDF */
 
+/* ===== Kopf ===== */
+.nav{display:flex;align-items:center;gap:6px 14px;margin-bottom:28px;flex-wrap:wrap}
+.brand{margin-right:auto;font-weight:800;letter-spacing:-.03em;font-size:1.15rem;display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand-logo{width:80px;height:80px;border-radius:20px;background:#fff;box-shadow:0 0 0 1px rgba(15,60,70,.08),0 6px 18px rgba(15,80,90,.16)}
+.navright{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.navl{text-decoration:none;padding:9px 14px;border-radius:10px;font-size:.92rem;font-weight:600;color:var(--ink);min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.navl.active{background:var(--ink);color:#fff}
+.navl svg{flex:none}
+.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:700;color:var(--acc);margin:0 0 10px}
+.zumcode{font-size:.88rem;margin-top:12px}.zumcode a{display:inline-block;padding:12px 0;margin:-4px 0}
+.hero{font-size:clamp(1.65rem,4.6vw,2.15rem);letter-spacing:-.04em;line-height:1.16;margin:0;-webkit-hyphens:manual;hyphens:manual}
+.kopf{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap}.kopf .row{margin:0}.kopf .muted{margin:0}.kopf h1{margin:0 0 4px}.kopf .pill.open{background:#fff}
+.uhr{font-size:1.1rem;color:var(--ink);font-variant-numeric:tabular-nums}
 
+/* ===== Lernende: Code, Anmelden, Warten ===== */
+.front{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px 18px;margin:-24px -22px -48px}
+.frontcard{width:100%;max-width:400px;margin:0;text-align:center;border:1px solid var(--rule);box-shadow:0 10px 40px rgba(15,80,90,.13);padding:26px 26px 28px}
+.frontcard p{margin:0;text-wrap:balance}
+.frontlogo{display:block;width:104px;height:104px;margin:0 auto}
+.frontcard .frontname{font-weight:800;letter-spacing:-.03em;font-size:1.1rem;margin:2px 0 12px}
+.frontcard h1{font-size:1.85rem;letter-spacing:-.03em;margin-bottom:8px;overflow-wrap:break-word}
+.frontcard .notice,.frontcard label.f,.frontcard details{text-align:left}
+.frontcard .row{flex-direction:column;align-items:stretch;gap:12px;margin:0}.frontcard .row .btn{min-height:52px;margin:0}
+.frontcard .s-bad{margin-top:12px}.frontcard .tipps{margin-top:14px}.nb{white-space:nowrap}.frontcard .tipps>a{display:inline-block;padding:14px 8px;margin:-14px -8px}
+.codein{text-align:center;text-transform:uppercase;font-size:1.35rem!important;font-weight:700;letter-spacing:.1em;padding:.85rem!important;margin-top:14px!important;border-color:var(--line)!important}
+.codein::placeholder{font-weight:400;letter-spacing:normal;text-transform:none;font-size:1rem}
+#code-err:empty,#s-err:empty,#wait-status:empty{display:none}
+.kz{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:var(--soft);border-radius:12px;min-height:52px;padding:6px 14px}.frontcard .kz{margin:14px 0}.kz b{font-size:1.3rem;letter-spacing:.06em}
+.notice.bleib{font-size:.92rem;line-height:1.45;margin:14px 0 0;text-wrap:pretty}
+.student-note{max-width:660px;margin:22px auto 0;color:var(--ink-2);font-size:.85rem;text-align:center}
+.student-note p{margin:0}.student-note p+p{margin-top:8px}.student-note span,.student-note b{display:inline-block}.student-note b{color:var(--ink);font-weight:600}.student-note i{font-style:normal}
+.front+p{text-align:center;margin:0}
 
+/* ===== Lernende: Bogen und Abgabe ===== */
+.top{position:sticky;top:0;z-index:20;margin:-24px calc(50% - 50vw) 0;background:linear-gradient(100deg,#c2f0de,#cbe8f7)}
+.top-in{max-width:900px;margin:0 auto;padding:11px 22px 12px}
+.meta{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:1.05rem;color:var(--ink-2)}.meta b{color:var(--ink)}
+.clock{font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink)}.clock.low{color:var(--bad-2)}
+.bogen-h{font-size:1.65rem;letter-spacing:-.015em;margin-top:20px}
+.sheet{margin:16px 0 0;padding:0;list-style:none}
+.item{display:grid;grid-template-columns:2.1rem 1fr;gap:0 10px;align-items:baseline;background:#fff;border-radius:14px;padding:14px 16px 16px 8px;margin-top:10px;box-shadow:0 2px 14px rgba(15,80,90,.07)}
+.item .no{color:var(--ink-2);font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.item .q{font-size:1.2rem;font-weight:700;overflow-wrap:anywhere}.item .q .hint{font-weight:400;color:var(--ink-2);font-size:.9rem;margin-left:8px}
+.item .ans{grid-column:2;margin-top:8px}
+.ans input[type=text]{font-size:1.15rem;border-color:var(--line);padding:.6rem .8rem}
+.ans input[type=text]:focus-visible{outline:none;border-color:var(--focus);box-shadow:0 0 0 3px rgba(29,154,102,.2)}
+.stick{position:sticky;bottom:0;z-index:5;margin:18px calc(50% - 50vw) -48px;padding:10px calc(50vw - 50%) calc(14px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--rule)}
+.stick p{margin:0 0 8px}#btn-submit{width:100%;min-height:52px}
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(15,36,56,.55);display:flex;align-items:center;justify-content:center;padding:20px}
+.overlay .card{width:100%;max-width:600px;margin:0;border-radius:20px;padding:26px 28px;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.overlay h2{font-size:1.55rem;letter-spacing:-.02em;margin:0 0 12px}.overlay .row{margin:18px 0 0}.overlay .btn{width:100%;min-height:56px}
+.done-head{display:flex;gap:16px;align-items:center}.done-head p{margin:0}
+.done-check{display:none;width:56px;height:56px;border-radius:28px;background:var(--ok);color:#fff;font-size:2rem;font-weight:800;align-items:center;justify-content:center;flex:none}
+#app.sent-ok .done-check{display:flex}
+#app.sent-ok #delivery,#app.sent-ok #download-answer,#app.sent-ok #copy-answer,#app.sent-ok #local-data{display:none}
+#method-ui{margin-bottom:16px}#fallback-panel{border-bottom:0}#fallback-panel:not([open]){margin-bottom:-8px}#fallback-panel .btn{margin-top:6px}
+#scan-status:empty,#a-status:empty,#fallback-status:empty,#share-status:empty{margin:0}
+#qr-result{background:#fff;padding:14px;display:inline-block;max-width:100%}#qr-result img,#qr-result canvas{max-width:100%;height:auto!important;image-rendering:pixelated}
 
+/* ===== Lehrkraft: Formular und Listen ===== */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 18px;align-items:end}
+.opt{display:flex;gap:12px;align-items:flex-start}
+.opt input{width:22px;height:22px;margin:11px 0 0;flex:none;accent-color:var(--ok)}
+.opt label{flex:1;padding:9px 0;min-height:44px;cursor:pointer}
+/* ⓘ: 44 px Tippfläche, sichtbar ist nur der Kreis. Offen bleibt er in der Zeile, die Erklärung steht darunter. */
+.tip{display:inline-block;vertical-align:middle;border:0;font-weight:400}.tip[open]{display:contents}.tip[open]>summary{display:inline-flex;vertical-align:middle}
+.tip>summary{position:relative;display:flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:0;margin:-12px 0;padding:0;list-style:none;color:var(--acc);font:italic 700 13px/1 Georgia,serif}
+.tip>summary::-webkit-details-marker{display:none}
+.tip>summary::before{content:"";position:absolute;left:50%;top:50%;width:21px;height:21px;margin:-10.5px 0 0 -10.5px;border:1.7px solid currentColor;border-radius:50%}
+.tip>p{max-width:62ch;margin:6px 0 8px;background:var(--ink);color:#fff;border-radius:12px;padding:10px 14px;font-size:.92rem;line-height:1.4}
+details.card{border:0;padding:12px 24px}
+.more{background:#fff;border:0;border-radius:14px;box-shadow:var(--shadow);padding:4px 16px;margin:16px 0}.more[open]{padding-bottom:14px}
+#parse-info+details{margin-top:14px}#parse-info details{margin-top:10px;border-bottom:0}#parse-info:has(details)+details{margin-top:0}
+#form .more{background:none;box-shadow:none;border-radius:0;padding:0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:18px 0 0}#form .more[open]{padding-bottom:14px}#form .more+.more{margin-top:0;border-top:0}
+.grade-row{display:grid;grid-template-columns:84px 1fr 166px;gap:12px;align-items:center;padding:4px 0}
+.grade-row input[type=range]{width:100%;min-height:44px;accent-color:var(--ok)}
+.grade-stepper{display:flex;align-items:center;gap:4px}.grade-stepper input[type=number]{width:70px;padding:.6rem .3rem;text-align:center;font-variant-numeric:tabular-nums}
+.grade-stepper .icon{width:44px;height:44px;flex:none;border:1.5px solid var(--edge);background:#fff;border-radius:10px;color:var(--acc);font-weight:700;font-size:1.15rem;cursor:pointer}
+.grade-preview{display:flex;flex-wrap:wrap;gap:6px;font-size:.85rem;margin:12px 0}.grade-preview span{padding:6px 10px;border-radius:9px;background:var(--paper-2)}
+.list{list-style:none;padding:0;margin:0}
+.list li{background:#fff;border-radius:14px;padding:14px 16px;margin-top:10px;box-shadow:var(--shadow)}
+.list li .row{gap:6px;margin:10px 0 0}.list li .btn{padding-left:12px;padding-right:12px}
+.steps-list{padding-left:22px;margin:8px 0}.steps-list>li{margin:0 0 18px}
+.pill,.badge{display:inline-block;border-radius:999px;padding:3px 10px;font-size:.8rem;font-weight:700;background:var(--sky);color:var(--ink-2)}
+h1 .pill{letter-spacing:0;vertical-align:.25em;white-space:nowrap}
+.pill.open,.badge.ok{background:#dff3e8;color:var(--acc)}.pill.waiting{background:var(--amber-bg);color:var(--amber)}.badge.warn{background:var(--bad-bg);color:#8a1c14}
+.tablewrap{overflow-x:auto;background:#fff;border-radius:14px;box-shadow:var(--shadow)}
+table.t{border-collapse:collapse;width:100%;font-size:.95rem}table.mini{width:auto}
+table.t th{text-align:left;font-size:.78rem;color:var(--ink-2);font-weight:700;padding:10px;border-bottom:1.5px solid var(--rule);white-space:nowrap}
+table.t td{padding:10px;border-top:1px solid var(--rule);vertical-align:top}
+table.t tr.flag td{background:#fffaf5}table.t tr.pending td{color:var(--ink-2)}
+#form table.t th,#form table.t td{padding:7px 14px 7px 0}
 
+/* ===== Code, Live-Auswertung ===== */
+.codebox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;background:#fff;border:1px solid var(--rule);border-radius:16px;padding:18px 20px;margin:16px 0}
+.card .codebox{background:var(--soft);border-color:#cfe9e0}
+.code-steps,.beamer-steps{margin:0}.code-steps dt{font-size:.85rem;font-weight:600;color:var(--ink-2);margin-top:12px}.code-steps dt:first-child{margin-top:0}.code-steps dd,.beamer-steps dd{margin:2px 0 0}
+.code-addr{font-weight:700;font-size:clamp(.86rem,4vw,1.0625rem);overflow-wrap:anywhere}
+.code-big{font-family:var(--mono);font-size:2.4rem;font-weight:800;letter-spacing:.06em;line-height:1.1}.code-big span+span,.beamer-code span+span{margin-left:.4em}
+.codebox-qr{text-align:center}.codebox-qr p{margin:6px 0 0}
+#qr,.qr{line-height:0}#qr{display:inline-block;padding:12px;background:#fff;border-radius:10px}#qr:empty{display:none}#qr img,#qr canvas,.qr img,.qr canvas{image-rendering:pixelated}
+#app:has(#live .nav) #live-nav,#app:has(#projector-exit) #live-nav{display:none}
+.kzs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.kzs span{border:1px solid var(--edge);background:#fff;border-radius:9px;padding:6px 12px;font-weight:700}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
+.kpi{background:#fff;border-radius:14px;padding:12px 18px;min-width:130px;box-shadow:var(--shadow)}.kpi b{display:block;font-size:1.7rem;font-variant-numeric:tabular-nums}.kpi span{font-size:.85rem;color:var(--ink-2)}
+.live-t td,.live-t th{white-space:nowrap}.live-t td:last-child{white-space:normal}
 
-
-
-
-
-
-
-
-.wait-card{max-width:520px;margin:12vh auto 0;text-align:center}
-.beamer-start{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.8rem 1.2rem;font-size:clamp(1rem,2vw,1.5rem);font-weight:700;color:var(--ink)}
-.beamer:has(.beamer-start) .beamer-qr-box img{width:min(30vh,320px)!important}
-.beamer-start .btn{font-size:clamp(1rem,1.8vw,1.3rem);padding:.75em 1.4em}
-.live-t tr.pending td{color:var(--ink-2)}
-.review-bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1rem;background:#fff;border:1px solid var(--rule);border-radius:14px;padding:10px 14px;margin:1rem 0;box-shadow:0 4px 14px rgba(15,36,56,.06)}
-.seg{display:inline-flex;border:1px solid var(--rule);border-radius:999px;padding:3px;gap:3px;margin:.2rem 0 1rem;background:#fff}
-.seg button{border:0;background:none;border-radius:999px;padding:.5rem 1rem;font:inherit;font-weight:600;color:var(--ink-2);cursor:pointer;min-height:40px}
-.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
-.vocab-card{border:1px solid var(--rule);border-radius:14px;padding:10px 14px;margin:0 0 .8rem;background:#fff}
-.vc-head{display:flex;flex-wrap:wrap;gap:.2rem .6rem;align-items:baseline;margin-bottom:.3rem}.vc-stat{margin-left:auto}
-.ans-group{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem .8rem;padding:.55rem 0;border-top:1px solid var(--rule)}
-.ans-group.is-open{background:#fff8e6;margin:0 -14px;padding:.55rem 14px}
-.ans-group:focus{outline:2px solid var(--ink);outline-offset:-2px}
-.ag-answer{font-weight:700}.ag-count{color:var(--ink-2);font-size:.9rem}.ans-group.wrong .ag-answer{color:#b3261e}
-.ag-actions{display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}.ag-actions .btn{min-height:40px}.ag-decided{font-weight:700}
-.ag-ok{margin:.45rem 0 0}.badge.warn{background:#fdecea;color:#8a1c14}
-.toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:.8rem;background:var(--ink);color:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 8px 30px rgba(0,0,0,.2);max-width:min(92vw,560px)}
-.toast[hidden]{display:none}.toast .btn{background:#fff;color:var(--ink);border-color:#fff}
-.review-summary{border:1px solid var(--rule);border-radius:14px;background:#fff;margin:0 0 1rem}
-.review-summary>summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:.25rem;padding:12px 44px 12px 14px;position:relative}
+/* ===== Empfangen, Nachkorrektur ===== */
+#scan-video{width:100%;max-height:350px;border-radius:14px;background:var(--ink)}#scan-video:not([hidden])~#scan-status{min-height:2.5em}
+.toolbar>a:not(.btn){display:inline-flex;align-items:center;min-height:44px}
+.card#live-review,.card#a-out{background:none;box-shadow:none;border-radius:0;padding:0}
+.review-summary{background:#fff;border:0;border-radius:14px;box-shadow:var(--shadow);margin:0 0 14px}
+.review-summary>summary{list-style:none;position:relative;display:flex;flex-direction:column;gap:4px;padding:14px 48px 14px 16px;font-weight:400}
 .review-summary>summary::-webkit-details-marker{display:none}
-.review-summary>summary::after{content:'';position:absolute;right:16px;top:50%;width:10px;height:10px;border-right:2px solid var(--ink-2);border-bottom:2px solid var(--ink-2);transform:translateY(-70%) rotate(45deg);transition:transform .15s}
+.review-summary>summary::after{content:"";position:absolute;right:20px;top:50%;width:9px;height:9px;border:solid var(--acc);border-width:0 2.5px 2.5px 0;transform:translateY(-70%) rotate(45deg);transition:transform .15s}
 .review-summary[open]>summary::after{transform:translateY(-30%) rotate(-135deg)}
-.rs-head{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem}.rs-title{font-size:1.25rem;font-weight:800;color:var(--ink)}
-.rs-meta{font-size:.88rem;color:var(--ink-2)}
-.review-summary>.tablewrap,.review-summary>.notice{margin:0 14px 14px}
-.badge.ok{background:#d7f2e4;color:#1f6b45}
-.vocab-card .vc-head{background:var(--paper-2);margin:-10px -14px .3rem;padding:10px 14px;border-radius:14px 14px 0 0;border-bottom:1px solid var(--rule);align-items:center}
-.vc-all{margin-left:.2rem}
-.ans-group.dec-1 .ag-answer{color:#1f7a4d}.ans-group.dec-h .ag-answer{color:#9a5b00}.ans-group.dec-0 .ag-answer{color:#b3261e}
-.vocab-card .vc-head+.ans-group{border-top:0}
-/* ===== Feinschliff (Nov. 2026): gleiche Farben, ruhigere Überschriften, klare Eingabefelder, Grün für Hauptaktionen ===== */
-h1{letter-spacing:-.02em}h2{letter-spacing:-.015em}
-.btn{background:var(--ok);border-color:var(--ok)}.btn:hover{filter:brightness(1.08)}
-.btn.sec{background:#fff;color:var(--ink);border-color:#c5d2dc}.btn.danger{background:var(--bad);border-color:var(--bad)}
-.codeentry-form input{font-family:var(--font);font-weight:600;font-size:1.6rem;letter-spacing:.14em;border:1.5px solid var(--line);border-radius:12px}
-.codeentry-form input::placeholder{font-weight:400;letter-spacing:normal}
-.sheet .item{background:#fff;border:0;border-radius:14px;padding:14px 16px 16px 6px;margin:0 0 10px;box-shadow:0 1px 2px rgba(15,36,56,.06)}
-.item .q{font-size:1.15rem}
-.item .ans{margin-top:.45rem}
-.ans input{border:1.5px solid var(--line);border-radius:10px;padding:.55rem .75rem;background:#fff}
-.ans input:focus-visible{border-color:var(--focus);box-shadow:0 0 0 3px rgba(29,154,102,.18)}
-.stick{border-top:0;background:linear-gradient(rgba(244,248,248,0),var(--paper) 22%)}
-#btn-submit{width:100%;min-height:52px;font-size:1.05rem}
+.review-summary>.tablewrap{box-shadow:none;border-radius:0;border-top:1px solid var(--rule);margin:0 6px}.review-summary>.notice{margin:0 16px 14px}
+.rs-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.rs-title{font-size:1.35rem;font-weight:800;letter-spacing:-.02em}.rs-meta{font-size:.88rem;color:var(--ink-2)}
+.review-bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;background:#fff;border-radius:14px;padding:10px 12px 10px 16px;margin:14px 0;box-shadow:0 2px 14px rgba(15,80,90,.12)}
+.seg{display:inline-flex;flex-wrap:wrap;background:#d8ebe5;border-radius:12px;padding:4px;gap:4px;margin:4px 0 16px;max-width:100%}
+.seg button{border:0;background:none;padding:9px 16px;border-radius:9px;font-weight:600;color:#3b5461;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fff;color:var(--acc);box-shadow:0 1px 3px rgba(15,80,70,.18)}
+.vocab-card{background:#fff;border-radius:14px;box-shadow:var(--shadow);margin:0 0 14px;overflow:hidden}
+.vc-head{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;background:var(--paper-2);border-bottom:1px solid var(--rule);padding:8px 10px 8px 16px;min-height:60px}.vc-stat{margin-left:auto}
+.ans-group{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;padding:9px 10px 9px 16px;border-top:1px solid var(--rule)}.vc-head+.ans-group{border-top:0}
+.ans-group.is-open{background:#fff8e6}.ans-group:focus{outline:2px solid var(--ink);outline-offset:-2px}
+.ag-answer{font-weight:700}.ag-count{color:var(--ink-2);font-size:.9rem}.ag-decided{font-weight:700}
+.ans-group.wrong .ag-answer,.ans-group.dec-0 .ag-answer{color:var(--bad-2)}.ans-group.dec-1 .ag-answer{color:var(--ok)}.ans-group.dec-h .ag-answer{color:var(--amber)}
+.ag-actions{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ag-ok{margin:0;padding:9px 16px}
+.more .vocab-card{box-shadow:none;border:1px solid var(--rule);margin:0 0 10px}
+#review-answers{background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:2px 16px;margin-top:12px}#review-answers>label.f{margin-top:12px}
+.review-item{padding:14px 0;border-top:1px solid var(--rule)}.review-item:first-child{border-top:0}.review-item .answer{font-size:1.1rem}.review-item select{width:auto;min-width:130px}.review-item .row{margin:10px 0 0}
+.toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:60;display:flex;gap:14px;align-items:center;background:var(--ink);color:#fff;border-radius:14px;padding:12px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:min(92vw,560px)}
+.toast .btn{color:var(--ink);border-color:#fff}
+
+/* ===== Beamer ===== */
+.beamer{position:fixed;inset:0;z-index:60;background:linear-gradient(112deg,#d3f5e6,#daf3f1 45%,#daeefa);color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:3vh;padding:5vh 5vw;overflow:auto}
+.beamer-close{position:absolute;top:16px;right:16px}
+.beamer-title{font-size:clamp(1.1rem,2.4vw,2rem);color:var(--ink-2);text-align:center;font-weight:700;margin:auto 0 0;max-width:78%}.beamer>:last-child{margin-bottom:auto}
+.beamer-main{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4vh 6vw}
+.beamer-steps{min-width:0}.beamer-steps dt{font-size:clamp(1rem,2vw,1.6rem);font-weight:600;color:var(--ink-2);margin-top:3vh}.beamer-steps dt:first-child{margin-top:0}
+.beamer-addr{font-size:clamp(1.2rem,2.6vw,2.7rem);font-weight:700;overflow-wrap:anywhere}
+.beamer-code{font-family:var(--mono);font-size:clamp(3.2rem,10.5vw,9rem);font-weight:800;letter-spacing:.05em;line-height:1}
+.beamer-qr{margin:0;text-align:center;flex:none}.beamer-qr-box{background:#fff;padding:14px;border-radius:14px;line-height:0;display:inline-block}.beamer-qr-box img,.beamer-qr-box canvas{width:min(32vh,320px)!important;height:auto!important;image-rendering:pixelated}.beamer-qr figcaption{color:var(--ink-2);font-size:clamp(.9rem,1.6vw,1.2rem);margin-top:10px}
+.beamer-start{display:flex;flex-direction:column;align-items:center;gap:2vh;font-size:clamp(1.4rem,3vw,2.6rem);font-variant-numeric:tabular-nums}
+.beamer-start .btn{min-height:64px;padding:14px 38px;border-radius:16px;font-size:clamp(1.15rem,2vw,1.7rem)}
+@media(min-width:900px) and (orientation:landscape){.beamer-main{flex-wrap:nowrap}}
+
+@media(max-width:640px){.wrap{padding:18px 14px 60px}.front{margin:-18px -14px -60px}.top{margin-top:-18px}.stick{margin-bottom:-60px}.top-in{padding-left:14px;padding-right:14px}.brand-logo{width:60px;height:60px;border-radius:16px}.navl{padding:9px 10px;gap:6px}.navright{gap:2px}.student-note b{display:block}.student-note i{display:none}.grid2{grid-template-columns:1fr}.card>.grid2:first-child>div+div label.f{margin-top:16px}.card{padding:18px 16px}.frontcard{padding:26px 22px 26px}.kpi{flex:1 1 auto;min-width:0;padding:12px}.kpi b{font-size:1.4rem}.review-bar .btn{width:100%}.vc-stat{margin-left:0}
+  .grade-row{grid-template-columns:1fr auto;gap:0 8px}.grade-row>input[type=range]{grid-column:1/-1;grid-row:2}
+  .live-t th:nth-child(4),.live-t td:nth-child(4){display:none}.live-t td,.live-t th{white-space:normal;padding-left:8px;padding-right:6px}}
+@media print{body{background:#fff}.noprint,.nav,.toolbar,.student-note,.beamer{display:none!important}.card{box-shadow:none}thead{display:table-header-group}@page{size:A4;margin:15mm}
+  body.print-key .wrap>*:not(#result){display:none}body.print-key #result>*:not(#key){display:none}#result{border:0;padding:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.boot-wait{opacity:1}}
 </style>
 </head>
 <body>
@@ -11746,6 +11711,17 @@ function downloadText(name, text, type) {
   a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
   setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
 }
+/* Restzeit in der Live-Auswertung: Dieses Gerät merkt sich, wann es die Arbeitszeit gestartet hat. Nur für die Anzeige. */
+function merkeStart(entry) {
+  try { if (entry && !entry.startedAt) { entry.startedAt = new Date().toISOString(); saveEntry(entry); } } catch (e) {}
+}
+function restzeit(entry) {
+  var min = entry && entry.test && entry.test.time, ab = Date.parse(entry && entry.startedAt);
+  if (!min) return 'ohne Zeitlimit';
+  if (isNaN(ab)) return min + ' Minuten';
+  var left = Math.round((ab + min * 60000 - Date.now()) / 1000);
+  return left > 0 ? 'noch ' + fmtTime(left) : 'Zeit ist um';
+}
 /* Beamer: zeigt, wie viele bereit sind, und startet die Arbeitszeit für alle. */
 function beamerStart(entry, ov) {
   var bar = document.createElement('div'); bar.className = 'beamer-start';
@@ -11762,7 +11738,7 @@ function beamerStart(entry, ov) {
   }
   btn.addEventListener('click', function () {
     btn.disabled = true; btn.textContent = 'Wird gestartet …';
-    apiPost(entry.test.ep, { action: 'start', testId: entry.id, token: entry.token }).then(function (j) { show({ status: j.status }); })
+    apiPost(entry.test.ep, { action: 'start', testId: entry.id, token: entry.token }).then(function (j) { merkeStart(entry); show({ status: j.status }); })
       .catch(function (e) { btn.disabled = false; btn.textContent = 'Arbeitszeit beginnen'; alert('Das hat nicht geklappt: ' + e.message); });
   });
   poll();
@@ -11773,8 +11749,8 @@ function showBeamer(entry, opener) {
   ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', 'Code für die Klasse');
   ov.innerHTML = '<button type="button" class="btn sec sm beamer-close">Schließen</button>' +
     '<p class="beamer-title">' + esc(entry.test.title) + '</p>' +
-    '<div class="beamer-main"><dl class="beamer-steps"><dt>1 · Seite öffnen</dt><dd class="beamer-addr">' + esc(studentAddr()) + '</dd>' +
-    '<dt>2 · Code eingeben</dt><dd class="beamer-code">' + codeHtml(displayCode(entry)) + '</dd></dl>' +
+    '<div class="beamer-main"><dl class="beamer-steps"><dt>1. Seite öffnen</dt><dd class="beamer-addr">' + esc(studentAddr()) + '</dd>' +
+    '<dt>2. Code eingeben</dt><dd class="beamer-code">' + codeHtml(displayCode(entry)) + '</dd></dl>' +
     '<figure class="beamer-qr"><div class="beamer-qr-box"></div><figcaption>oder mit der Kamera scannen</figcaption></figure></div>';
   document.body.appendChild(ov);
   try { new QRCode(ov.querySelector('.beamer-qr-box'), { text: studentLink(entry), width: 360, height: 360, correctLevel: QRCode.CorrectLevel.M }); }
@@ -11793,19 +11769,24 @@ function showBeamer(entry, opener) {
   try { var fs = ov.requestFullscreen || ov.webkitRequestFullscreen; if (fs) { var pr = fs.call(ov); if (pr && pr.catch) pr.catch(function () {}); } } catch (e) {}
 }
 function studentAddr() { return displayAddr() + '#code'; }
+/* Rahmen für Code, Anmelden, Warten und Fehler – genauso aufgebaut wie in Grammarbeit */
+function frontHtml(inner) { return '<div class="front"><div class="card frontcard"><img class="frontlogo" src="' + LOGO_URI + '" width="104" height="104" alt=""><p class="frontname">Vokabeltester</p>' + inner + '</div>'; }
 function codeEntryHtml() {
-  return '<div class="codeentry"><div class="card codeentry-card">' +
-    '<img class="entry-logo" src="' + LOGO_URI + '" alt="" width="96" height="96"><h1>Code eingeben</h1>' +
-    '<p class="muted">Den Code bekommst du von deiner Lehrkraft.</p>' +
-    '<div class="code-form codeentry-form"><input id="code-in" type="text" maxlength="14" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" placeholder="z. B. K7M 4QX" aria-label="Code der Lehrkraft" aria-describedby="code-err">' +
-    '<button class="btn" id="code-go" type="button">Öffnen</button></div>' +
+  return frontHtml('<h1>Code eingeben</h1><p class="muted">Den Code bekommst du von deiner Lehrkraft.</p>' +
+    '<input id="code-in" class="codein" type="text" maxlength="14" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" placeholder="z. B. K7M 4QX" aria-label="Code der Lehrkraft" aria-describedby="code-err">' +
+    '<button class="btn wide" id="code-go" type="button">Öffnen</button>' +
     '<p id="code-err" class="small s-bad" role="status"></p>' +
-    '<p class="small muted codeentry-back"><a href="#">Test anlegen (für Lehrkräfte)</a></p>' +
-    '</div>' + studentNoteHtml() + '</div>';
+    '<p class="small tipps"><a href="#">Test anlegen (für Lehrkräfte)</a></p>') + studentNoteHtml() + '</div>';
 }
 function studentNoteHtml() {
-  return '<div class="student-note"><p><span>Automatisierte Vorkorrektur</span> · <span>Abschließende Bewertung durch die Lehrkraft</span></p>' +
+  return '<div class="student-note"><p><b>Automatisierte Vorkorrektur</b> <i aria-hidden="true">·</i> <b>Abschließende Bewertung durch die Lehrkraft</b></p>' +
     '<p><span>Dein Name wird nicht abgefragt –</span> <span>nur dein Kürzel.</span> <span>Das Kürzel wird nach ' + KEEP_DAYS + ' Tagen gelöscht.</span></p></div>';
+}
+/* Hinweis beim Anmelden und Warten – nur, wenn das Verlassen der Seite in diesem Test erfasst wird */
+function bleibHtml(test) { return test.watch === false ? '' : '<div class="notice bleib"><b>Bleib auf dieser Seite.</b> Verlässt du sie während des Tests, wird das gespeichert und deiner Lehrkraft gemeldet.</div>'; }
+/* Beide Tools haben gleich aufgebaute Codes: Bei einem unbekannten Code führt ein Link nach nebenan */
+function andereAppHtml(code) {
+  return /\/vokabeltester\/(index\.html?)?$/i.test(location.pathname) ? '<p class="small tipps">Code für eine Grammatikarbeit?<br><a href="../grammarbeit/#' + esc(code) + '">In Grammarbeit öffnen</a></p>' : '';
 }
 function renderCodeEntry() { APP.innerHTML = codeEntryHtml(); bindCodeBar(); }
 function bindCodeBar() {
@@ -11964,7 +11945,7 @@ function connBanner() {
 }
 function announceList(t) {
   var idm = idmOf(t), lines = [];
-  lines.push('Kennung: ' + (idm === 'nr' ? 'die eigene Nummer in der Klassenliste' : idm === 'ini' ? 'die eigenen Initialen (Lisa Berger → LB)' : 'zwei Buchstaben vom Vornamen plus zwei vom Nachnamen (Lisa Berger → LIBE)') + '.');
+  lines.push('Anmelden mit ' + (idm === 'nr' ? 'der eigenen Nummer aus der Klassenliste' : idm === 'ini' ? 'den eigenen Initialen (Lisa Berger → LB)' : 'dem Kürzel: zwei Buchstaben vom Vornamen plus zwei vom Nachnamen (Lisa Berger → LIBE)') + '.');
   if (t.hint) lines.push('Vor dem Start Autokorrektur und Wortvorschläge ausschalten: Einstellungen → Allgemein → Tastatur.');
   if (t.watch !== false) lines.push('Wer die Seite verlässt (andere App, anderer Tab, Home), bekommt eine Warnung; du siehst es später in der Auswertung.');
   if (t.time) lines.push('Nach ' + t.time + ' Minuten wird automatisch abgegeben.');
@@ -11979,7 +11960,7 @@ function showResult(entry) {
   var link = studentLink(entry), ready = codeReady(entry), waiting = !!(t.ep && !entry.code);
   var shareBtns = '<button class="btn sec" id="btn-share-link" type="button">Link teilen (AirDrop …)</button><button class="btn sec" type="button" data-copy="' + esc(link) + '">Link kopieren</button>';
   var top = ready
-    ? '<div class="codebox"><dl class="code-steps"><dt>1 · Seite öffnen</dt><dd class="code-addr">' + esc(studentAddr()) + '</dd><dt>2 · Code eingeben</dt><dd class="code-big">' + codeHtml(displayCode(entry)) + '</dd></dl>' +
+    ? '<div class="codebox"><dl class="code-steps"><dt>1. Seite öffnen</dt><dd class="code-addr">' + esc(studentAddr()) + '</dd><dt>2. Code eingeben</dt><dd class="code-big">' + codeHtml(displayCode(entry)) + '</dd></dl>' +
       '<div class="codebox-qr"><div id="qr"></div><p class="small muted" id="qr-note"></p></div></div>' +
       '<div class="row"><button class="btn" id="btn-beamer" type="button">Am Beamer zeigen</button>' + shareBtns + '</div>'
     : waiting
@@ -11989,7 +11970,7 @@ function showResult(entry) {
       '<div id="qr"></div><p class="small muted" id="qr-note"></p><div class="row">' + shareBtns + '</div>';
   el.hidden = false;
   el.innerHTML =
-    '<h2 style="margin-top:.2rem">„' + esc(t.title) + '“ ist fertig</h2><p class="muted">' + facts + '</p>' +
+    '<h2>„' + esc(t.title) + '“ ist fertig</h2><p class="muted">' + facts + '</p>' +
     top +
     '<div id="short-status" class="small"></div>' +
     (entry.short ? '<div class="row"><button class="btn" id="btn-live">Live-Auswertung öffnen</button></div>' : '') +
@@ -12037,9 +12018,9 @@ function renderTests() {
   if (!ul) return;
   if (!tests.length) { ul.innerHTML = '<li class="muted">Noch keine Tests. Der erste erscheint hier, sobald du ihn erstellt hast.</li>'; return; }
   ul.innerHTML = tests.map(function (t) {
-    return '<li data-id="' + esc(t.id) + '"><b>' + esc(t.title) + '</b> <span class="small muted">' + t.count + ' Vokabeln, ' + fmtDate(t.created) + (t.code ? ', Code ' + esc(displayCode(t)) : '') + '</span>' +
-      '<div class="row">' + (t.short ? '<button class="btn sec sm" data-act="live">Live-Auswertung</button>' : '') +
-      (codeReady(t) ? '<button class="btn sec sm" data-act="beamer">Code am Beamer</button>' : '') + (t.code ? '<button class="btn sec sm" data-act="copy">Link kopieren</button>' : '') + '<button class="btn sec sm" data-act="show">Anzeigen</button><button class="btn sec sm" data-act="tpl">Als Vorlage</button><button class="btn sec sm" data-act="del">Löschen</button></div></li>';
+    return '<li data-id="' + esc(t.id) + '"><b>' + esc(t.title) + '</b><br><span class="small muted">' + t.count + ' Vokabeln, ' + fmtDate(t.created) + (t.code ? ', Code ' + esc(displayCode(t)) : '') + '</span>' +
+      '<div class="row">' + (t.short ? '<button class="btn sm" data-act="live">Live-Auswertung</button>' : '') +
+      (codeReady(t) ? '<button class="btn sec sm" data-act="beamer">Code am Beamer</button>' : '') + (t.code ? '<button class="btn sec sm" data-act="copy">Link kopieren</button>' : '') + '<button class="btn sec sm" data-act="show">Anzeigen</button><button class="btn sec sm" data-act="tpl">Als Vorlage</button><button class="btn quiet sm" data-act="del">Löschen</button></div></li>';
   }).join('');
 }
 function onTestsClick(e) {
@@ -12080,7 +12061,7 @@ function bootStudent(params) {
   if (params.get('t')) {
     try { var pid = JSON.parse(b64uDecode(params.get('t'))).id, p = lsGet('vt_pending_' + pid, null); if (p) { renderDone(p.test, p.payload, p.local); return; } } catch (e) {}
   }
-  APP.innerHTML = '<p class="muted">Test wird geladen …</p>';
+  APP.innerHTML = '<div class="front"><p class="muted">Test wird geladen …</p></div>';
   var ep, code, rawCode, load;
   if (params.get('t')) {
     ep = params.get('e') ? b64uDecode(params.get('e')) : DEFAULT_ENDPOINT;
@@ -12102,13 +12083,16 @@ function bootStudent(params) {
     renderStart(test);
   }).catch(function (e) {
     var viaCode = !params.get('t');
-    if (viaCode && /Kein Test/.test(e.message)) renderError('Zum Code ' + rawCode + ' gibt es keinen Test. Bitte den Code noch einmal genau abschreiben.');
+    if (viaCode && /Kein Test/.test(e.message)) renderError('Zum Code ' + rawCode + ' gibt es keinen Test. Bitte den Code noch einmal genau abschreiben.', andereAppHtml(rawCode));
     else renderError('Der Test konnte nicht geladen werden: ' + e.message + '. Link prüfen oder die Lehrkraft fragen.');
     if (viaCode && !params.get('e')) { var r = APP.querySelector('.row'); if (r) r.insertAdjacentHTML('afterbegin', '<a class="btn" href="#code">Code neu eingeben</a>'); }
     if (ep) APP.insertAdjacentHTML('beforeend', '<p class="small muted">Für die Lehrkraft: ' + esc(epTail(ep)) + '</p>');
   });
 }
-function renderError(msg) { APP.innerHTML = '<h1>Vokabeltest</h1><div class="notice err">' + esc(msg) + '</div><div class="row"><button class="btn sec" onclick="location.reload()">Erneut versuchen</button></div>'; }
+function renderError(msg, mehr) {
+  APP.innerHTML = frontHtml('<h1>Das hat nicht geklappt</h1><div class="notice err">' + esc(msg) + '</div>' +
+    '<div class="row"><button class="btn sec" type="button" onclick="location.reload()">Erneut versuchen</button></div>' + (mehr || '')) + '</div>';
+}
 function buildSession(test) {
   var items = test.items.slice();
   if (test.shuffle) shuffle(items);
@@ -12117,10 +12101,10 @@ function buildSession(test) {
 function testDir(test) { var ds = test.items.map(function (i) { return i.d; }); return ds.every(function (d) { return d === 'de2en'; }) ? 'de2en' : ds.every(function (d) { return d === 'en2de'; }) ? 'en2de' : 'mix'; }
 /* Zentraler Start: Lernende melden sich an und warten, bis die Lehrkraft die Arbeitszeit startet. */
 function waitForStart(test, run) {
-  APP.innerHTML = '<div class="card wait-card"><p class="eyebrow">' + esc(test.title) + '</p><h1>Gleich geht es los.</h1>' +
-    '<p>Deine Kennung: <b>' + esc(run.kennung) + '</b></p>' +
-    '<p class="muted">Warte, bis deine Lehrkraft die Arbeitszeit startet. Diese Seite geht dann von selbst weiter – bitte nicht schließen.</p>' +
-    '<p class="small muted" id="wait-status" role="status"></p></div>';
+  APP.innerHTML = frontHtml('<p class="muted">' + esc(test.title) + '</p><h1>Gleich geht es los.</h1>' +
+    '<p class="kz"><span class="muted">' + esc(IDM[idmOf(test)].student) + '</span><b>' + esc(run.kennung) + '</b></p>' +
+    '<p class="muted">Warte, bis deine Lehrkraft die Arbeitszeit startet. Die Seite geht dann von selbst weiter.</p>' + bleibHtml(test) +
+    '<p class="small muted tipps" id="wait-status" role="status"></p>') + studentNoteHtml() + '</div>';
   var ep = test.ep, done = false;
   apiPost(ep, { action: 'join', testId: test.id, kennung: run.kennung }).catch(function () {});
   function go() {
@@ -12143,20 +12127,20 @@ function renderStart(test) {
   var pending = lsGet(pendingKey(test), null);
   if (pending && !test.preview) { renderDone(pending.test, pending.payload, pending.local); return; }
   var idm = idmOf(test), cfg = IDM[idm];
-  APP.innerHTML =
-    (test.preview ? '<div class="notice info">Vorschau · Keine echte Abgabe. Ergebnisse werden nicht gesendet.</div>' : '') +
-    '<header><p class="muted">Vokabeltest' + (test.teacher ? ' bei ' + esc(test.teacher) : '') + '</p><h1>' + esc(test.title) + '</h1>' +
-    '<p>' + test.items.length + ' Vokabeln, ' + dirLabel(testDir(test)) + (test.time ? ', ' + test.time + ' Minuten' : '') + '.</p></header>' +
+  APP.innerHTML = frontHtml(
+    (test.preview ? '<div class="notice"><b>Vorschau</b> – nichts wird gesendet.</div>' : '') +
+    '<p class="muted">Vokabeltest' + (test.teacher ? ' bei ' + esc(test.teacher) : '') + '</p><h1>' + esc(test.title) + '</h1>' +
+    '<p class="muted">' + esc(test.items.length) + ' Vokabeln, <span class="nb">' + dirLabel(testDir(test)) + '</span>' + (test.time ? ', ' + esc(test.time) + '&nbsp;Minuten' : '') + '</p>' +
     (test.status === 'closed' ? '<div class="notice">Dieser Test wurde von der Lehrkraft schon beendet. Du kannst ihn schreiben, deine Abgabe wird aber als verspätet gekennzeichnet.</div>' : '') +
-    (test.hint ? '<details class="card" style="padding:.3rem 1.1rem"><summary>Vor dem Start: Autokorrektur am iPad ausschalten</summary>' +
-      '<p class="small">Einstellungen → Allgemein → Tastatur → „Auto-Korrektur“ und „Vorschläge“ ausschalten. Mach das jetzt, bevor du auf „Test starten“ tippst.</p></details>' : '') +
-    '<div class="card">' +
     '<label class="f" for="s-id">' + cfg.student + (cfg.example ? ' <span class="muted">(' + cfg.example + ')</span>' : '') + '</label>' +
     (idm === 'nr'
-      ? '<input type="number" id="s-id" min="1" max="99" inputmode="numeric" autocomplete="off">'
-      : '<input type="text" id="s-id" maxlength="' + cfg.len + '" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false">') +
-    '<p class="small muted" style="margin-top:1rem">Schreibe die Übersetzung in die Zeile unter jedem Wort. Mehrere Lösungen trennst du mit „/“. Antworten werden auf diesem Gerät zwischengespeichert. Warte nach dem Abgeben auf die Empfangsbestätigung' + (test.time ? '; nach ' + test.time + ' Minuten wird automatisch abgegeben' : '') + (test.watch !== false ? '. Verlässt du die Seite, wird das vermerkt' : '') + '.</p>' +
-    '<div class="row"><button class="btn" id="btn-start">Test starten</button></div><div id="s-err" class="small s-bad"></div></div>' + studentNoteHtml();
+      ? '<input type="number" id="s-id" class="codein" min="1" max="99" inputmode="numeric" autocomplete="off">'
+      : '<input type="text" id="s-id" class="codein" maxlength="' + cfg.len + '" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false">') +
+    '<button class="btn wide" id="btn-start" type="button">' + (test.gate && !test.preview ? 'Weiter' : 'Test starten') + '</button><p id="s-err" class="small s-bad" role="status"></p>' +
+    bleibHtml(test) +
+    '<p class="small muted tipps">Mehrere Lösungen trennst du mit „/“. ' + (test.time ? 'Nach ' + esc(test.time) + '&nbsp;Minuten wird automatisch abgegeben. ' : '') + 'Warte nach dem Abgeben auf die Bestätigung.</p>' +
+    (test.hint ? '<details class="tipps"><summary>Autokorrektur am iPad ausschalten</summary>' +
+      '<p class="small">Einstellungen → Allgemein → Tastatur → „Auto-Korrektur“ und „Vorschläge“ ausschalten. Mach das jetzt, bevor es losgeht.</p></details>' : '')) + studentNoteHtml() + '</div>';
   var field = $('#s-id');
   $('#btn-start').addEventListener('click', function () {
     var v = field.value.trim(); if (cfg.upper) v = v.toUpperCase();
@@ -12172,9 +12156,9 @@ function renderTest(test, run, resumed) {
   var mix = testDir(test) === 'mix', watch = test.watch !== false, session = run.session;
   var state = { lastFocus: 0, done: false, visHandler: null };
   APP.innerHTML =
-    (test.time ? '<div class="timer" id="timer"><span>Verbleibende Zeit</span><span id="timer-left"></span></div>' : '') +
-    '<h1 style="font-size:1.5rem;margin-top:1rem">' + esc(test.title) + '</h1>' +
-    '<p class="muted small">' + esc(run.kennung) + (mix ? ' – die Zielsprache steht hinter jedem Wort.' : ' – ' + dirLabel(testDir(test)) + '.') + '</p>' +
+    '<div class="top"><div class="top-in meta"><b>' + esc(run.kennung) + '</b>' + (test.time ? '<span class="clock" id="timer">noch <span id="timer-left"></span></span>' : '') + '</div></div>' +
+    '<h1 class="bogen-h">' + esc(test.title) + '</h1>' +
+    '<p class="muted">' + (mix ? 'Die Zielsprache steht hinter jedem Wort.' : dirLabel(testDir(test))) + '</p>' +
     (resumed ? '<div class="notice info">Dein begonnener Test wird fortgesetzt.</div>' : '') +
     '<ol class="sheet">' + session.map(function (it, i) {
       return '<li class="item"><span class="no">' + (i + 1) + '</span><span class="q">' + esc(it.q) + (mix ? '<span class="hint">→ ' + (it.d === 'de2en' ? 'Englisch' : 'Deutsch') + '</span>' : '') + '</span>' +
@@ -12192,7 +12176,11 @@ function renderTest(test, run, resumed) {
   });
   updateFill();
   function finish(mode) { if (state.done) return; submit(test, run, mode, state); }
-  $('#btn-submit').addEventListener('click', function () { finish(''); });
+  $('#btn-submit').addEventListener('click', function () {
+    // Alles ausgefüllt: einmal nachfragen. Sind Felder leer, fragt submit() wie bisher selbst nach.
+    if (inputs.every(function (x) { return x.value.trim(); }) && !confirm('Test endgültig abgeben?\n\nDanach kannst du nichts mehr ändern.')) return;
+    finish('');
+  });
   if (test.time) {
     var remaining = test.time * 60 - Math.round((Date.now() - Date.parse(run.startedAt)) / 1000);
     if (remaining <= 0) { finish('time'); return; }
@@ -12236,9 +12224,10 @@ function renderLive(params) {
   var testId = String(params.get('live') || '').toUpperCase();
   var entry = lsGet(LS.tests, []).filter(function (t) { return t.id === testId; })[0];
   var ep = (entry && entry.test.ep) || activeEp(), token = entry ? entry.token : '';
-  if (!ep || !testId || !token) { APP.innerHTML = '<h1>Live-Auswertung</h1><div class="notice err">Diese Auswertung gibt es nur auf dem Gerät, mit dem du den Test erstellt hast. Dort über „Meine Tests“ öffnen.</div><p class="small"><a href="#">← Zurück</a></p>'; return; }
+  if (!ep || !testId || !token) { APP.innerHTML = nav('') + '<h1>Live-Auswertung</h1><div class="notice err">Diese Auswertung gibt es nur auf dem Gerät, mit dem du den Test erstellt hast. Dort über „Meine Tests“ öffnen.</div>'; return; }
   LIVE = { testId: testId, token: token, ep: ep, entry: entry, data: null, err: '' };
-  APP.innerHTML = '<header><p class="small noprint"><a href="#">← Zurück zum Editor</a></p><div id="live"><p class="muted">Auswertung wird geladen …</p></div></header>';
+  APP.innerHTML = '<div id="live-nav">' + nav('') + '</div><div id="live"><p class="muted">Auswertung wird geladen …</p></div>';
+  setInterval(function () { var u = $('#live-rest'); if (u && LIVE) u.textContent = restzeit(LIVE.entry); }, 1000);
   fetchLive();
   poll = setInterval(function () { if (document.visibilityState === 'visible') fetchLive(); }, POLL_MS);
   if (!renderLive.visHooked) { renderLive.visHooked = true; document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible' && LIVE && poll) fetchLive(); }); }
@@ -12309,11 +12298,11 @@ function importStatus(s, note) {
 var scannerStream = null, scanTick = null, scanEpoch = 0, qrParts = Object.create(null), gradeDraft = null;
 var DEFAULT_GRADES = [11/12*100,9/12*100,7/12*100,5/12*100,0.000001];
 function tip(text) { return '<details class="tip"><summary aria-label="Erklärung anzeigen">i</summary><p>'+esc(text)+'</p></details>'; }
+var RAD = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M10.4 4.7L10.7 1.9L13.3 1.9L13.6 4.7L16 5.7L18.2 3.9L20.1 5.8L18.3 8L19.3 10.4L22.1 10.7L22.1 13.3L19.3 13.6L18.3 16L20.1 18.2L18.2 20.1L16 18.3L13.6 19.3L13.3 22.1L10.7 22.1L10.4 19.3L8 18.3L5.8 20.1L3.9 18.2L5.7 16L4.7 13.6L1.9 13.3L1.9 10.7L4.7 10.4L5.7 8L3.9 5.8L5.8 3.9L8 5.7Z"/><circle cx="12" cy="12" r="3.1"/></svg>';
 function nav(active) {
-  function tab(h, label) { return '<a class="' + (active === h ? 'active' : '') + '" href="#' + h + '"' + (active === h ? ' aria-current="page"' : '') + '>' + label + '</a>'; }
-  return '<nav class="nav noprint" aria-label="Hauptnavigation"><span class="brand"><img class="brand-logo" src="' + LOGO_URI + '" alt="" width="80" height="80">Vokabeltester</span>' +
-    '<div class="nav-main"><div class="nav-tabs">' + tab('', 'Tests') + tab('a', 'Empfangen') + '</div>' +
-    '<a class="nav-setup' + (active === 'settings' ? ' current' : '') + '" href="#settings"' + (active === 'settings' ? ' aria-current="page"' : '') + '>Einrichtung</a></div></nav>';
+  function tab(h, label) { return '<a class="navl' + (active === h ? ' active' : '') + '" href="#' + h + '"' + (active === h ? ' aria-current="page"' : '') + '>' + label + '</a>'; }
+  return '<nav class="nav noprint" aria-label="Hauptnavigation"><a class="brand" href="#"><img class="brand-logo" src="' + LOGO_URI + '" alt="" width="80" height="80">Vokabeltester</a>' +
+    '<span class="navright">' + tab('', 'Tests') + tab('a', 'Empfangen') + tab('settings', RAD + 'Einrichtung') + '</span></nav>';
 }
 function methodName(m) { return { airdrop: 'Lehrkraft-Gerät (AirDrop)', qr: 'Lehrkraft-Gerät (QR-Scan)' }[m] || 'Lehrkraft-Gerät (AirDrop)'; }
 function studentMethod(m) { return { server: 'Direkt senden', airdrop: 'Per AirDrop senden', qr: 'Als QR-Code zeigen' }[m] || 'Direkt senden'; }
@@ -12324,9 +12313,9 @@ function renderTeacher() {
   var teacher = lsGet(LS.teacher, '');
   APP.innerHTML = nav('') +
     '<header class="noprint"><p class="eyebrow">Vokabeltest anlegen&nbsp;· Digital teilen &amp; schreiben&nbsp;· Auswerten lassen</p>' +
-    '<h1 style="hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word">Dreiviertel&shy;automatisierte<br>Korrektur&shy;entlastung für Vokabeltests</h1></header>' +
-    '<section id="form" class="noprint">' +
-    '<h2>Neuer Test</h2>' +
+    '<h1 class="hero">Dreiviertel&shy;automatisierte<br>Korrektur&shy;entlastung für Vokabeltests</h1><p class="zumcode"><a href="#code">Ich habe einen Code (Schüler:in)</a></p></header>' +
+    '<h2 class="noprint">Neuer Test</h2>' +
+    '<section id="form" class="card noprint">' +
     '<div class="grid2">' +
     '<div><label class="f" for="f-title">Titel</label><input type="text" id="f-title" placeholder="z. B. Unit 2, Words 1–24" autocomplete="off" maxlength="120"></div>' +
     '<div><label class="f" for="f-teacher">Dein Kürzel <span class="muted">(optional)</span></label><input type="text" id="f-teacher" value="' + esc(teacher) + '" placeholder="z. B. WGM" autocomplete="off" maxlength="6"></div>' +
@@ -12342,7 +12331,7 @@ function renderTeacher() {
     '<details><summary>KI-Prompt: Liste aus Buchseite oder Screenshot erstellen lassen</summary>' +
     '<p class="small">Vokabelseite abfotografieren, Bild zusammen mit diesem Prompt in einen KI-Assistenten laden, das Ergebnis oben einfügen. Kapitelangabe anpassen. Zeilen mit (?) musst du vor dem Erstellen prüfen, das Tool lässt sie nicht durch.</p>' +
     '<div class="row"><button class="btn sec sm" id="btn-copy-prompt" type="button">Prompt kopieren</button></div>' +
-    '<pre id="ai-prompt" style="max-height:none;white-space:pre-wrap">' + esc(AI_PROMPT) + '</pre></details>' +
+    '<pre id="ai-prompt">' + esc(AI_PROMPT) + '</pre></details>' +
 
     '<label class="f" for="f-dir">Was die Lernenden sehen</label><select id="f-dir">' +
     '<option value="de2en">das deutsche Wort – sie schreiben das englische Wort</option>' +
@@ -12355,7 +12344,7 @@ function renderTeacher() {
 
     '<details class="more" id="more"><summary>Weitere Einstellungen</summary>' +
     '<h3>Test</h3>' +
-    '<div class="opt"><input type="checkbox" id="f-gate" checked><label for="f-gate">Start durch die Lehrkraft' + tip('Die Lernenden geben Code und Kennung ein und warten dann. Erst wenn du „Arbeitszeit beginnen“ drückst – am Beamer oder in der Live-Auswertung –, startet der Test auf allen Geräten gleichzeitig.') + '</label></div>' +
+    '<div class="opt"><input type="checkbox" id="f-gate" checked><label for="f-gate">Start durch die Lehrkraft' + tip('Die Lernenden geben Code und Kürzel ein und warten dann. Erst wenn du „Arbeitszeit beginnen“ drückst – am Beamer oder in der Live-Auswertung –, startet der Test auf allen Geräten gleichzeitig.') + '</label></div>' +
     '<div class="opt"><input type="checkbox" id="f-shuffle" checked><label for="f-shuffle">Reihenfolge für jede Person mischen</label></div>' +
     '<div class="opt"><input type="checkbox" id="f-watch" checked><label for="f-watch">Verlassen der Seite erfassen' + tip('Die Person wird gewarnt, du siehst es in der Auswertung. Keine automatische Abgabe – auch die Bildschirmsperre zählt als Verlassen.') + '</label></div>' +
     '<div class="opt"><input type="checkbox" id="f-hint"><label for="f-hint">Hinweis zum Ausschalten der Autokorrektur' + tip('Zeigt vor dem Start, wie Autokorrektur und Wortvorschläge am iPad ausgeschaltet werden. Die Eingabefelder unterdrücken die Autokorrektur ohnehin.') + '</label></div>' +
@@ -12364,22 +12353,22 @@ function renderTeacher() {
     '<div class="opt"><input type="checkbox" id="f-lenient"><label for="f-lenient">Deutsche Artikel und Platzhalter ignorieren' + tip('Englische Artikel (the, a, an) zählen immer als richtig. Mit dieser Option zählen auch ein fehlender oder falscher deutscher Artikel (der, die, das) und Platzhalter wie sth., sb., etw., jdn. als richtig – sonst erscheinen sie in der Nachkorrektur als Grenzfall.') + '</label></div>' +
     '<div class="opt"><input type="checkbox" id="f-to" checked><label for="f-to">„to“ bei Verben ignorieren' + tip('„to go“ und „go“ zählen beide als richtig.') + '</label></div>' +
     '<div class="opt"><input type="checkbox" id="f-half"><label for="f-half">Fast richtig: halber Punkt' + tip('Grenzfälle – ein Tippfehler ab vier Buchstaben oder ein fehlender bzw. falscher deutscher Artikel – bekommen vorläufig einen halben Punkt statt keinen. In der Nachkorrektur entscheidest du endgültig.') + '</label></div>' +
-    '<h3>Kennung der Lernenden</h3>' +
-    '<select id="f-idm" aria-label="Kennungsformat">' +
+    '<h3>Klasse</h3>' +
+    '<label class="f" for="f-idm">So melden sich die Lernenden an</label><select id="f-idm">' +
     '<option value="libe" selected>' + IDM.libe.teacher + '</option><option value="nr">' + IDM.nr.teacher + '</option><option value="ini">' + IDM.ini.teacher + '</option></select>' +
-    '<label class="f" for="f-roster">Kennungen der Klasse <span class="muted">(optional)</span>' + tip('Dann zeigt die Live-Auswertung, wer noch fehlt.') + '</label>' +
+    '<label class="f" for="f-roster">Klassenliste <span class="muted">(optional)</span>' + tip('Dann zeigt die Live-Auswertung, wer noch fehlt.') + '</label>' +
     '<textarea id="f-roster" class="short" placeholder="LIBE, MAMU, JOSC …"></textarea>' +
     '<h3>Nach der Abgabe</h3>' +
     '<label class="f" for="f-show">Was die Lernenden sehen</label><select id="f-show">' +
     '<option value="none">nur „Abgegeben“</option><option value="full">Vorläufige Punkte, Note und Lösungen</option></select>' +
     '</details>' +
     '<details class="more" id="grade-settings"><summary>Notenschlüssel anpassen ' + tip('Die voreingestellten Grenzen entsprechen dem bisherigen Schlüssel. Verschiebe eine Grenze oder gib die Mindestpunktzahl ein. Halbe Punkte sind möglich. Der Schlüssel gilt nur für diesen Test.') + '</summary><div id="grades-editor"></div></details>' +
-    '<div class="row" style="margin-top:.6rem"><button class="btn" id="btn-create">Test erstellen</button></div>' +
+    '<div class="row" style="margin:20px 0 0"><button class="btn" id="btn-create">Test erstellen</button></div>' +
     '<div id="create-err"></div>' +
     '</section>' +
 
     '<section id="result" class="card" hidden></section>' +
-    '<section class="noprint"><h2>Meine Tests</h2><p class="small muted">Auf diesem Gerät gespeichert · <a href="#settings">Sicherung</a></p><ul class="tests" id="tests"></ul></section>';
+    '<section class="noprint"><h2 style="margin-top:40px">Meine Tests</h2><p class="small muted">Auf diesem Gerät gespeichert · <a href="#settings">Sicherung</a></p><ul class="list" id="tests"></ul></section>';
   $('#f-list').addEventListener('input', updateParseInfo);
   $('#parse-info').addEventListener('click', function (e) { if (e.target.id === 'btn-swap') { swapCols = !swapCols; updateParseInfo(); } });
   $('#f-idm').addEventListener('change', updateRosterHint);
@@ -12415,7 +12404,7 @@ function setupHtml() {
   var ep = lsGet(LS.ep, '') || DEFAULT_ENDPOINT;
   return '<h2>Server verbinden</h2>' +
     '<div id="ep-state"></div>' +
-    '<div class="small muted">Nur mit einem Webspace verwenden, den die Schule freigegeben hat.' + tip('Auf dem Server werden Kennung, Antworten, Dauer und Zeitpunkt gespeichert – Leistungsdaten, auch wenn dort nur „07“ steht. Die Listennummer ist die sparsamste Kennung. Für Schülerdaten braucht es in der Regel einen Auftragsverarbeitungsvertrag mit dem Webhoster.') + '</div>' +
+    '<div class="small muted">Nur mit einem Webspace verwenden, den die Schule freigegeben hat.' + tip('Auf dem Server werden Kürzel, Antworten, Dauer und Zeitpunkt gespeichert – Leistungsdaten, auch wenn dort nur „07“ steht. Am sparsamsten ist die Listennummer. Für Schülerdaten braucht es in der Regel einen Auftragsverarbeitungsvertrag mit dem Webhoster.') + '</div>' +
     '<details id="setup-steps"' + (setupDone() ? '' : ' open') + '><summary>Einrichtung in fünf Schritten</summary>' +
     '<p class="small muted">Beispiel alwaysdata.net – bei anderen Webhostern heißen die Menüs anders.</p><ol class="steps-list small">' +
     '<li><b>Webspace mit PHP anlegen.</b> Bei einem Webhoster mit PHP ein Konto einrichten, z. B. kostenlos bei <b>alwaysdata.net</b>. Deine Seite hat dann eine Adresse wie <code>https://KONTO.alwaysdata.net</code>. Eine Freigabe-Einstellung ist nicht nötig.</li>' +
@@ -12448,10 +12437,10 @@ function bindSetup() {
   refreshEpState();
 }
 function renderSettings() {
-  APP.innerHTML = nav('settings') + '<p class="eyebrow">Einmal einrichten</p><h1>Einrichtung.</h1>' +
+  APP.innerHTML = nav('settings') + '<h1>Einrichtung</h1>' +
     '<section class="card" id="setup">' + setupHtml() + '</section>' +
-    '<section class="card"><h2 style="margin-top:0">Sicherung &amp; Gerätewechsel</h2><p class="small muted">Für Gerätewechsel. Enthält Lösungen und Zugänge – nie an die Klasse geben.</p><div class="row"><button class="btn sec sm" id="backup-all">Sicherung herunterladen</button><label class="btn sec sm" for="restore-file">Sicherung einlesen</label><input id="restore-file" type="file" accept=".json" hidden></div><p id="restore-status" role="status"></p></section>' +
-    '<section class="card"><details><summary>Datenschutz &amp; lokale Daten</summary><p class="small">Ergebnisse bleiben bis zur Löschung auf diesem Gerät beziehungsweise auf deinem Server. QR-Verarbeitung und Auswertung erfolgen hier im Browser. Es werden keine externen Schriftarten, QR-Dienste oder Analysewerkzeuge geladen.</p><p class="small muted">Auf dem Server werden Kennung, Antworten, Bearbeitungsdauer, Zeitpunkt und gegebenenfalls Unterbrechungen gespeichert. Beim Laden einer gehosteten Seite können beim Betreiber Verbindungsdaten anfallen. Den schulischen Datenschutzhinweis vor dem Einsatz bereitstellen.</p><button class="btn sec sm" id="local-clear">Lokale Tool-Daten löschen</button><p class="small muted">Daten auf dem Server und heruntergeladene Dateien bleiben dabei erhalten. Tests auf dem Server lassen sich in ihrer Auswertung löschen.</p></details></section>';
+    '<section class="card"><h2>Sicherung &amp; Gerätewechsel</h2><p class="small muted">Für Gerätewechsel. Enthält Lösungen und Zugänge – nie an die Klasse geben.</p><div class="row"><button class="btn sec sm" id="backup-all">Sicherung herunterladen</button><label class="btn sec sm" for="restore-file">Sicherung einlesen</label><input id="restore-file" type="file" accept=".json" hidden></div><p id="restore-status" role="status"></p></section>' +
+    '<details class="card"><summary>Datenschutz &amp; lokale Daten</summary><p class="small">Ergebnisse bleiben bis zur Löschung auf diesem Gerät beziehungsweise auf deinem Server. QR-Verarbeitung und Auswertung erfolgen hier im Browser. Es werden keine externen Schriftarten, QR-Dienste oder Analysewerkzeuge geladen.</p><p class="small muted">Auf dem Server werden Kürzel, Antworten, Bearbeitungsdauer, Zeitpunkt und gegebenenfalls Unterbrechungen gespeichert. Beim Laden einer gehosteten Seite können beim Betreiber Verbindungsdaten anfallen. Den schulischen Datenschutzhinweis vor dem Einsatz bereitstellen.</p><button class="btn sec sm" id="local-clear">Lokale Tool-Daten löschen</button><p class="small muted">Daten auf dem Server und heruntergeladene Dateien bleiben dabei erhalten. Tests auf dem Server lassen sich in ihrer Auswertung löschen.</p></details>';
   bindSetup();
  $('#backup-all').onclick=function(){download('vokabeltest_sicherung.json',JSON.stringify({kind:'VT_BACKUP',version:5,tests:lsGet(LS.tests,[]),results:lsGet(LS.results,[]),reviews:lsGet('vt_review',{})},null,2));};
  $('#restore-file').onchange=async function(e){try{var o=JSON.parse(await e.target.files[0].text());if(o.kind!=='VT_BACKUP'||!Array.isArray(o.tests))throw Error('Keine Lehrkraft-Sicherung.');var tests=lsGet(LS.tests,[]),n=0;o.tests.forEach(function(t){if(!t||!t.test||!Array.isArray(t.test.items)||!t.id)return;if(!tests.some(function(x){return x.id===t.id;})){tests.push(t);n++;}});if(!lsSet(LS.tests,tests))throw Error('Nicht genügend Gerätespeicher.');var imp=importResults((o.results||[]).map(validResult).filter(Boolean));var r=lsGet('vt_review',{});Object.keys(o.reviews||{}).forEach(function(k){if(!r[k])r[k]=o.reviews[k];});if(!lsSet('vt_review',r)||!imp.saved)throw Error('Nicht alle Daten konnten gespeichert werden.');purgeOld(true);$('#restore-status').textContent=n+' Tests ergänzt. Vorhandene Tests und Korrekturen bleiben unverändert.';}catch(err){$('#restore-status').textContent=err.message;}e.target.value='';};
@@ -12467,7 +12456,7 @@ function markSent(id){if(typeof id!=='string'||!id)return;var s=lsGet('vt_sent',
 
 function submit(test,run,mode,state){var btn=$('#btn-submit');if(!btn||btn.disabled)return;var values=$$('.ans input').map(function(i){return i.value;}),empty=values.filter(function(a){return !a.trim();}).length;if(!mode&&empty&&!confirm(empty+' Felder sind noch leer. Trotzdem abgeben?'))return;if(state.visHandler)document.removeEventListener('visibilitychange',state.visHandler);btn.disabled=true;state.done=true;if(timer){clearInterval(timer);timer=null;}if(wakeLock){wakeLock.release().catch(function(){});wakeLock=null;}var answers=run.session.map(function(it,i){return {id:it.id,a:String(values[i]||'').trim()};});var payload={action:'result',v:5,testId:test.id,submissionId:run.submissionId,kennung:run.kennung,startedAt:run.startedAt,submittedAt:new Date().toISOString(),durationSec:Math.round((Date.now()-Date.parse(run.startedAt))/1000),auto:mode,left:run.left,answers:answers};var local={v:5,testId:test.id,submissionId:run.submissionId,title:test.title,kennung:run.kennung,idm:idmOf(test),submittedAt:payload.submittedAt,startedAt:run.startedAt,durationSec:payload.durationSec,auto:mode,leftCount:run.left.length,leftText:run.left.length?run.left.length+' Unterbrechung(en)':'',answers:answers};if(test.preview){APP.innerHTML='<div class="card"><p class="eyebrow">Vorschau beendet</p><h1>So sieht die Abgabe aus.</h1><p>Im echten Test folgt jetzt: '+studentMethod(transportOf(test).primary)+'. Diese Vorschau hat keine Antworten übertragen.</p><button class="btn sec" onclick="window.close()">Vorschau schließen</button></div>';return;}var saved=lsSet(pendingKey(test),{test:test,payload:payload,local:local,sent:false});renderDone(test,payload,local);if(!saved)$('#send').insertAdjacentHTML('beforeend','<p><b>Gerätespeicher nicht verfügbar. Jetzt die Antwortdatei herunterladen und dieses Fenster geöffnet lassen.</b></p>');}
 function resultText(test,local){return 'VT2:'+b64uEncode(JSON.stringify(local));}
-function renderDone(test,payload,local){var tr=transportOf(test),pending=lsGet(pendingKey(test),null),sent=!!(pending&&pending.sent);APP.classList.toggle('sent-ok',sent);APP.innerHTML='<p class="eyebrow">'+esc(test.title)+'</p><h1>Antworten gesichert.</h1><p class="muted">Kennung '+esc(local.kennung)+' · '+local.answers.length+' Antworten</p><div id="send" class="notice '+(sent?'good':'info')+'" role="status">'+(sent?'Empfang bestätigt. Du kannst das Fenster schließen.':'Bitte jetzt übergeben. Bis dahin bleiben die Antworten auf diesem Gerät.')+'</div><section class="card" id="delivery"><div id="method-ui"></div><details id="fallback-panel"><summary>Übertragung klappt nicht?</summary><p class="small muted">Wechsle zum vereinbarten Ersatzweg. Bereits eingegangene Abgaben werden anhand ihrer Abgabe-ID erkannt.</p><button class="btn sec" id="fallback-button">'+studentMethod(tr.fallback)+'</button></details></section><div class="row"><button class="btn sec sm" id="download-answer">Antwortdatei sichern</button><button class="btn sec sm" id="copy-answer">Antwortdaten kopieren</button></div><details class="more" id="local-data"><summary>Empfang und lokale Daten</summary><p class="small">Bei AirDrop oder QR lasse dir den Eingang von der Lehrkraft bestätigen. Danach kannst du die lokalen Antworten löschen. Heruntergeladene Dateien bleiben erhalten.</p><button class="btn sec sm" id="clear-answer">Empfang bestätigt – lokale Antworten löschen</button></details><div id="provisional"></div>';
+function renderDone(test,payload,local){var tr=transportOf(test),pending=lsGet(pendingKey(test),null),sent=!!(pending&&pending.sent);APP.classList.toggle('sent-ok',sent);APP.innerHTML='<div class="card"><div class="done-head"><span class="done-check" aria-hidden="true">✓</span><div><p class="muted">'+esc(test.title)+'</p><h1>Antworten gesichert.</h1><p class="muted"><b>'+esc(local.kennung)+'</b> · '+local.answers.length+' Antworten</p></div></div><div id="send" class="notice '+(sent?'good':'info')+'" role="status">'+(sent?'Empfang bestätigt. Du kannst das Fenster schließen.':'Bitte jetzt übergeben. Bis dahin bleiben die Antworten auf diesem Gerät.')+'</div></div><section class="card" id="delivery"><div id="method-ui"></div><details id="fallback-panel"><summary>Übertragung klappt nicht?</summary><p class="small muted">Wechsle zum vereinbarten Ersatzweg. Bereits eingegangene Abgaben werden anhand ihrer Abgabe-ID erkannt.</p><button class="btn sec" id="fallback-button">'+studentMethod(tr.fallback)+'</button></details></section><div class="row"><button class="btn sec sm" id="download-answer">Antwortdatei sichern</button><button class="btn sec sm" id="copy-answer">Antwortdaten kopieren</button></div><details class="more" id="local-data"><summary>Empfang und lokale Daten</summary><p class="small">Bei AirDrop oder QR lasse dir den Eingang von der Lehrkraft bestätigen. Danach kannst du die lokalen Antworten löschen. Heruntergeladene Dateien bleiben erhalten.</p><button class="btn sec sm" id="clear-answer">Empfang bestätigt – lokale Antworten löschen</button></details><div id="provisional"></div>';
  $('#download-answer').onclick=function(){download('vokabeltest_'+test.id+'_'+local.kennung+'.json',JSON.stringify(local));};$('#copy-answer').onclick=function(e){copyText(resultText(test,local),e.currentTarget);};$('#clear-answer').onclick=function(){if(!confirm('Hat die Lehrkraft den Eingang bestätigt? Danach sind die Antworten auf diesem Gerät nicht mehr wiederherstellbar.'))return;markSent(local.submissionId);try{localStorage.removeItem(pendingKey(test));localStorage.removeItem(runKey(test));ssDel(runKey(test));ssSet('vt_done_'+test.id,1);}catch(e){}APP.innerHTML='<h1>Fertig.</h1><p>Lokale Antworten gelöscht.</p>';};
  $('#fallback-button').onclick=function(){showMethod(tr.fallback);};
  function showMethod(m){var next=m===tr.primary?tr.fallback:tr.primary;$('#fallback-button').textContent=studentMethod(next)+'';$('#fallback-button').onclick=function(){showMethod(next);};$('#fallback-panel').open=false;var box=$('#method-ui');box.innerHTML='<h2 style="margin-top:0">'+studentMethod(m)+'</h2><p class="small muted">'+(m==='server'?'Antworten direkt an die Lehrkraft senden.':m==='airdrop'?'Öffne das Teilen-Menü, wähle AirDrop und das Gerät deiner Lehrkraft.':'Zeige diesen Code deiner Lehrkraft. Sie scannt ihn in „Empfangen“.')+'</p>';
@@ -12499,7 +12488,7 @@ function fmtDelay(fromIso, toIso) {
 }
 function lateText(r, closedAt) { return 'später Eingang' + (closedAt && r.submittedAt ? ' (+' + fmtDelay(closedAt, r.submittedAt) + ')' : ''); }
 function reviewTable(rows, t, closedAt) {
-  return '<table class="t"><thead><tr><th>Kennung</th><th>Punkte</th><th>Note</th><th>Hinweise</th></tr></thead><tbody>' + rows.map(function (r) {
+  return '<table class="t"><thead><tr><th>Kürzel</th><th>Punkte</th><th>Note</th><th>Hinweise</th></tr></thead><tbody>' + rows.map(function (r) {
     var h = [], n = r.items.filter(isOpenItem).length;
     if (n) h.push(n + (n > 1 ? ' Grenzfälle' : ' Grenzfall') + ' offen');
     if (t.roster && t.roster.length && t.roster.indexOf(r.kennung) < 0) h.push('nicht in der Klassenliste');
@@ -12775,7 +12764,7 @@ function renderReview(box, test, raw, entry) {
   if ($('#review-unconfirm', box)) $('#review-unconfirm', box).onclick = function () { r.confirmed = false; if (saveReview(test.id, r)) rerender(); };
   if($('#remote-delete',box))$('#remote-delete',box).onclick=function(){if(!confirm('Test und Antworten endgültig vom Server löschen?'))return;apiPost(entry.test.ep,{action:'delete',testId:test.id,token:entry.token}).then(function(){stopPoll();$('#remote-status',box).textContent='Vom Server gelöscht. Lokale Daten bleiben erhalten.';}).catch(function(e){$('#remote-status',box).textContent='Nicht gelöscht: '+e.message;});};
 }
-function renderAnalysis(){APP.innerHTML=nav('a')+'<p class="eyebrow">Sammeln · Prüfen · Zurückgeben</p><h1>Antworten empfangen.</h1><section class="card"><label class="f" for="fallback-method" style="margin-top:0">Falls die Übertragung zum Server scheitert, senden die Lernenden an <details class="tip"><summary aria-label="Ersatzweg erklären">i</summary><p id="fallback-help"></p></details></label><select id="fallback-method"></select><p id="fallback-status" class="small" role="status"></p></section><section class="card"><div class="toolbar"><label class="btn" for="a-files">Antwortdateien einlesen</label><input id="a-files" type="file" multiple accept=".txt,.json" hidden><button class="btn sec" id="scan-start">Kamera starten</button><button class="btn sec" id="scan-stop" hidden>Kamera stoppen</button></div><p class="small muted">Dateien aus AirDrop auswählen oder Ergebnis-QR-Codes der Lernenden scannen.</p><video id="scan-video" muted playsinline hidden></video><canvas id="scan-canvas" hidden></canvas><p id="scan-status" class="small" role="status" aria-live="polite"></p><details><summary>Antwortdaten als Text / QR-Bild einlesen</summary><label class="f" for="a-text">Kopierte Antwortdaten oder QR-Teil</label><textarea class="short" id="a-text"></textarea><div class="row"><button class="btn sec sm" id="a-import">Text einlesen</button><label class="btn sec sm" for="qr-image">QR-Bild auswählen</label><input type="file" id="qr-image" accept="image/*" hidden></div></details><p id="a-status" class="small" role="status"></p></section><label class="f" for="a-test">Test auswählen</label><select id="a-test"></select><section class="card" id="a-out"></section><div class="row"><button class="btn sec sm" id="export-answers">Gesammelte Antworten herunterladen</button><button class="btn sec sm" id="delete-local-results">Lokale Antworten dieses Tests löschen</button></div><details><summary>Auf einem anderen Gerät gescannt?</summary><p class="small">Antwortdatei herunterladen und auf dem Lehrkraftgerät einlesen. Für direkte Bewertung hier: die Lehrkraft-Sicherung unter „Einrichtung“ importieren.</p></details>';
+function renderAnalysis(){APP.innerHTML=nav('a')+'<h1>Antworten empfangen</h1><section class="card"><label class="f" for="fallback-method">Falls die Übertragung zum Server scheitert, senden die Lernenden an <details class="tip"><summary aria-label="Ersatzweg erklären">i</summary><p id="fallback-help"></p></details></label><select id="fallback-method"></select><p id="fallback-status" class="small" role="status"></p></section><section class="card"><div class="toolbar"><label class="btn" for="a-files">Antwortdateien einlesen</label><input id="a-files" type="file" multiple accept=".txt,.json" hidden><button class="btn sec" id="scan-start">Kamera starten</button><button class="btn sec" id="scan-stop" hidden>Kamera stoppen</button></div><p class="small muted">Dateien aus AirDrop auswählen oder Ergebnis-QR-Codes der Lernenden scannen.</p><video id="scan-video" muted playsinline hidden></video><canvas id="scan-canvas" hidden></canvas><p id="scan-status" class="small" role="status" aria-live="polite"></p><details><summary>Antwortdaten als Text / QR-Bild einlesen</summary><label class="f" for="a-text">Kopierte Antwortdaten oder QR-Teil</label><textarea class="short" id="a-text"></textarea><div class="row"><button class="btn sec sm" id="a-import">Text einlesen</button><label class="btn sec sm" for="qr-image">QR-Bild auswählen</label><input type="file" id="qr-image" accept="image/*" hidden></div></details><p id="a-status" class="small" role="status"></p></section><label class="f" for="a-test">Test auswählen</label><select id="a-test"></select><section class="card" id="a-out"></section><div class="row"><button class="btn sec sm" id="export-answers">Gesammelte Antworten herunterladen</button><button class="btn sec sm" id="delete-local-results">Lokale Antworten dieses Tests löschen</button></div><details><summary>Auf einem anderen Gerät gescannt?</summary><p class="small">Antwortdatei herunterladen und auf dem Lehrkraftgerät einlesen. Für direkte Bewertung hier: die Lehrkraft-Sicherung unter „Einrichtung“ importieren.</p></details>';
  (function(){var p=getTransport();function refresh(save){var fb=$('#fallback-method').value||p.fallback;$('#fallback-method').innerHTML=['airdrop','qr'].map(function(m){return '<option value="'+m+'" '+(m===fb?'selected':'')+'>'+methodName(m)+'</option>';}).join('');$('#fallback-help').textContent=transportHelp(fb);if(save)$('#fallback-status').textContent=lsSet('vt_transfer',{fallback:fb})?'Gespeichert – gilt für neue Tests.':'Speichern nicht möglich.';}$('#fallback-method').onchange=function(){refresh(true);};refresh(false);})();
  $('#a-files').onchange=async function(e){try{var all=[];for(var f of e.target.files){if(f.size>5000000)throw Error('Datei zu groß.');all=all.concat(extractResults(await f.text()));}var s=importResults(all);importStatus(s,all.length?'':' – keine gültigen Antworten gefunden');renderAnalysisTable();}catch(err){$('#a-status').textContent=err.message;}e.target.value='';};
  $('#a-import').onclick=function(){var text=$('#a-text').value.trim();if(text.indexOf('VTQ1:')===0){receiveFrame(text);return;}var list=extractResults(text);importStatus(importResults(list),list.length?'':' – keine gültigen Antworten');renderAnalysisTable();};$('#a-test').onchange=renderAnalysisTable;$('#scan-start').onclick=startScanner;$('#scan-stop').onclick=stopScanner;
@@ -12819,8 +12808,8 @@ function drawLiveOpen(box, l) {
     '<div class="kpi"><b>' + (graded.length ? String(Math.round(avgP * 10) / 10).replace('.', ',') : '–') + '</b><span>Ø Punkte' + (max ? ' von ' + max : '') + '</span></div>' +
     '<div class="kpi"><b>' + (graded.length ? String(Math.round(avgN * 10) / 10).replace('.', ',') : '–') + '</b><span>Ø Note</span></div>' +
     '<div class="kpi"><b>' + rows.length + (roster.length ? ' / ' + roster.length : '') + '</b><span>abgegeben</span></div></div>';
-  var miss = roster.length ? (missing.length ? '<p class="small"><b>Fehlt noch:</b> ' + missing.map(esc).join(' · ') + '</p>' : '<p class="small s-ok"><b>Alle haben abgegeben.</b></p>') : '';
-  var table = (rows.length || joinedOpen.length) ? '<div class="tablewrap"><table class="t live-t"><thead><tr><th>Kennung</th><th>Punkte</th><th>Note</th><th>Abgabe</th><th>Hinweise</th></tr></thead><tbody>' +
+  var miss = roster.length ? (missing.length ? '<p class="small"><b>Fehlt noch:</b> ' + missing.map(esc).join(', ') + '</p>' : '<p class="small s-ok"><b>Alle haben abgegeben.</b></p>') : '';
+  var table = (rows.length || joinedOpen.length) ? '<div class="tablewrap"><table class="t live-t"><thead><tr><th>Kürzel</th><th>Punkte</th><th>Note</th><th>Abgabe</th><th>Hinweise</th></tr></thead><tbody>' +
     rows.map(function (x) {
       return '<tr' + (x.notes.length ? ' class="flag"' : '') + '><td><b>' + esc(x.k) + '</b></td>' +
         '<td>' + (x.g ? pts(x.g.score) + ' / ' + x.g.max : '–') + '</td>' +
@@ -12836,17 +12825,24 @@ function drawLiveOpen(box, l) {
     var hardest = Object.keys(missC).sort(function (a, b) { return missC[b] - missC[a]; });
     hard = '<details id="live-hard"' + (l.hardOpen ? ' open' : '') + '><summary>Schwierigste Vokabeln</summary>' + hardestTable(hardest, missC, seen, label).replace(/<h3>[^<]*<\/h3>/, '') + '</details>';
   }
-  box.innerHTML = '<div class="live-head"><div><p class="eyebrow">Live-Auswertung · ' + (waiting ? 'wartet auf Start' : 'läuft') + '</p><h1>' + esc(d.title) + '</h1>' +
-    '<p class="small muted" id="live-sync" role="status">' + esc(sync) + '</p></div>' +
-    '<button class="btn sec sm noprint" id="live-projector" type="button">Beameransicht</button></div>' +
-    warn + (waiting ? '<div class="notice info start-card"><b>Die Lernenden warten auf den Start.</b> Bereit: ' + joinedOpen.length + (roster.length ? ' von ' + roster.length : '') + (joinedOpen.length ? '<br><span class="small">' + joinedOpen.map(esc).join(' · ') + '</span>' : '') + '<div class="row" style="margin-top:.6rem"><button class="btn" id="live-start" type="button">Arbeitszeit beginnen</button></div></div>' : '') + kpi + miss + table + hard +
-    '<div class="row" style="margin-top:1.4rem"><button class="btn danger" id="live-close" type="button"' + (l.closing ? ' disabled>Wird beendet …' : '>Test beenden') + '</button><button class="btn sec sm" id="live-refresh" type="button">Jetzt aktualisieren</button></div>';
+  var code = codeReady(l.entry) ? displayCode(l.entry) : '', start = '';
+  if (waiting) start = '<div class="card start-card"><p><b>Bereit: ' + joinedOpen.length + (roster.length ? ' von ' + roster.length : '') + '</b></p>' +
+    (joinedOpen.length ? '<p class="kzs">' + joinedOpen.map(function (k) { return '<span>' + esc(k) + '</span>'; }).join('') + '</p>' + (missing.length ? '<p class="small muted">Fehlt noch: ' + missing.map(esc).join(', ') + '</p>' : '') : '') +
+    '<div class="row" style="margin-bottom:0"><button class="btn" id="live-start" type="button">Arbeitszeit beginnen</button><span class="small muted">' + (test && test.time ? test.time + ' Minuten' : 'ohne Zeitlimit') + '</span></div></div>';
+  box.innerHTML = '<div class="kopf"><div><p class="muted">Live-Auswertung</p><h1>' + esc(d.title) + ' <span class="pill ' + (waiting ? 'waiting">wartet auf Start' : 'open">läuft') + '</span></h1>' +
+    '<p class="small muted">' + (waiting ? '' : '<b class="uhr" id="live-rest">' + esc(restzeit(l.entry)) + '</b> &nbsp; ') + '<span id="live-sync" role="status">' + esc(sync) + '</span></p></div>' +
+    '<div class="row noprint">' + (code ? '<button class="btn sec" id="live-beamer" type="button">Am Beamer zeigen</button>' : '') + '<button class="btn sec" id="live-projector" type="button">Namen ausblenden</button></div></div>' + warn +
+    (code ? '<div class="codebox"><dl class="code-steps"><dt>1. Seite öffnen</dt><dd class="code-addr">' + esc(studentAddr()) + '</dd><dt>2. Code eingeben</dt><dd class="code-big">' + codeHtml(code) + '</dd></dl><div class="qr" id="live-qr"></div></div>' : '') +
+    start + (waiting && !rows.length ? '' : kpi + miss + table) + hard +
+    '<div class="row" style="margin-top:20px"><button class="btn sec" id="live-refresh" type="button">Jetzt aktualisieren</button><button class="btn danger" id="live-close" type="button"' + (l.closing ? ' disabled>Wird beendet …' : '>Test beenden') + '</button></div>';
+  if (code) try { new QRCode($('#live-qr'), { text: studentLink(l.entry), width: 132, height: 132, correctLevel: QRCode.CorrectLevel.M }); } catch (e) {}
+  if (code) $('#live-beamer').onclick = function (e) { showBeamer(l.entry, e.currentTarget); };
   $('#live-projector').onclick = function () { l.projector = true; drawLive(); };
   $('#live-close').addEventListener('click', closeLive);
   var sb = $('#live-start');
   if (sb) sb.addEventListener('click', function () {
     sb.disabled = true; sb.textContent = 'Wird gestartet …';
-    apiPost(l.ep, { action: 'start', testId: l.testId, token: l.token }).then(fetchLive).catch(function (e) { sb.disabled = false; sb.textContent = 'Arbeitszeit beginnen'; alert('Das hat nicht geklappt: ' + e.message); });
+    apiPost(l.ep, { action: 'start', testId: l.testId, token: l.token }).then(function () { merkeStart(l.entry); fetchLive(); }).catch(function (e) { sb.disabled = false; sb.textContent = 'Arbeitszeit beginnen'; alert('Das hat nicht geklappt: ' + e.message); });
   });
   $('#live-refresh').addEventListener('click', fetchLive);
   var h = $('#live-hard'); if (h) h.addEventListener('toggle', function () { l.hardOpen = h.open; });
