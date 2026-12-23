@@ -12177,9 +12177,14 @@ function renderTest(test, run, resumed) {
   updateFill();
   function finish(mode) { if (state.done) return; submit(test, run, mode, state); }
   $('#btn-submit').addEventListener('click', function () {
-    // Alles ausgefüllt: einmal nachfragen. Sind Felder leer, fragt submit() wie bisher selbst nach.
-    if (inputs.every(function (x) { return x.value.trim(); }) && !confirm('Test endgültig abgeben?\n\nDanach kannst du nichts mehr ändern.')) return;
-    finish('');
+    // Sind Felder leer, fragt submit() wie bisher selbst nach. Ist alles ausgefüllt: einmal nachfragen, in der Seite selbst – so läuft die Zeit weiter.
+    if (inputs.some(function (x) { return !x.value.trim(); })) { finish(''); return; }
+    var box = $('#warn'), vorher = box.innerHTML;
+    box.innerHTML = '<div class="overlay" role="dialog" aria-modal="true" aria-label="Abgabe"><div class="card"><h2>Test endgültig abgeben?</h2><p>Danach kannst du <b>nichts mehr ändern</b>.</p>' +
+      '<div class="row"><button class="btn" id="frage-nein" type="button">Weiterarbeiten</button><button class="btn danger" id="frage-ja" type="button">Ja, endgültig abgeben</button></div></div></div>';
+    $('#frage-nein').addEventListener('click', function () { box.innerHTML = vorher; });
+    $('#frage-ja').addEventListener('click', function () { box.innerHTML = vorher; finish(''); });
+    $('#frage-nein').focus();
   });
   if (test.time) {
     var remaining = test.time * 60 - Math.round((Date.now() - Date.parse(run.startedAt)) / 1000);
