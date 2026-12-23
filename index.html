@@ -12138,7 +12138,6 @@ function renderStart(test) {
       : '<input type="text" id="s-id" class="codein" maxlength="' + cfg.len + '" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false">') +
     '<button class="btn wide" id="btn-start" type="button">' + (test.gate && !test.preview ? 'Weiter' : 'Test starten') + '</button><p id="s-err" class="small s-bad" role="status"></p>' +
     bleibHtml(test) +
-    '<p class="small muted tipps">Mehrere Lösungen trennst du mit „/“. ' + (test.time ? 'Nach ' + esc(test.time) + '&nbsp;Minuten wird automatisch abgegeben. ' : '') + 'Warte nach dem Abgeben auf die Bestätigung.</p>' +
     (test.hint ? '<details class="tipps"><summary>Autokorrektur am iPad ausschalten</summary>' +
       '<p class="small">Einstellungen → Allgemein → Tastatur → „Auto-Korrektur“ und „Vorschläge“ ausschalten. Mach das jetzt, bevor es losgeht.</p></details>' : '')) + studentNoteHtml() + '</div>';
   var field = $('#s-id');
